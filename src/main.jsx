@@ -4,6 +4,7 @@ import Landing from "./landing/Landing.jsx";
 import RadiographLanding from "./v2/Radiograph.jsx";
 import CheckPage from "./v2/Check.jsx";
 import BotPage from "./v2/Bot.jsx";
+import { CriteriaIndexPage, CriterionPage, CRITERIA } from "./criteria/CriteriaPages.jsx";
 import { LegalPage } from "./legal/Legal.jsx";
 import { PrivacyPolicyPage } from "./legal/PrivacyPolicy.jsx";
 import { ChangelogPage } from "./changelog/Changelog.jsx";
@@ -37,6 +38,10 @@ const LEGACY_HASH = {
 
 function getView() {
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  if (path === "/criteria") return "criteria";
+  // In production nginx serves the prerendered HTML for these; the SPA only
+  // renders them in development and as a fallback
+  if (path.startsWith("/criteria/")) return "criterion:" + path.slice("/criteria/".length);
   return PATH_VIEW[path] || "home";
 }
 
@@ -56,6 +61,11 @@ function App() {
     return () => window.removeEventListener("popstate", onPop);
   }, []);
 
+  if (view === "criteria") return <CriteriaIndexPage />;
+  if (view.startsWith("criterion:")) {
+    const c = CRITERIA.find((x) => x.slug === view.slice("criterion:".length));
+    return c ? <CriterionPage criterion={c} /> : <CriteriaIndexPage />;
+  }
   switch (view) {
     case "privacy": return <PrivacyPolicyPage />;
     case "legal-notice": return <LegalPage />;

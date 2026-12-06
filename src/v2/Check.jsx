@@ -8,6 +8,7 @@ import React from "react";
 import "./radiograph.css";
 import { Plate, Report, Meta, Expose, Stamped, Icon } from "./parts.jsx";
 import { EdgeNav, SiteFooter, HEADER_H } from "./Radiograph.jsx";
+import { criterionPathForId } from "../criteria/CriteriaPages.jsx";
 
 // Same origin in production (the service is routed under /api), a local
 // service in development (vite.config.js proxies /api).
@@ -204,6 +205,9 @@ function Criteria({ result }) {
       <h2 className="rg-sign rg-s3" style={{ maxWidth: "12ch", color: "var(--d6)" }}>
         Every criterion, <span style={{ color: "var(--em)" }}>measured.</span>
       </h2>
+      <p className="rg-read" style={{ marginTop: 18 }}>
+        Each criterion links to its page: what is checked, why it matters and how it is weighted. <a className="rg-link" href="/criteria">All criteria and the method</a>.
+      </p>
       <div style={{ marginTop: "clamp(30px, 4.6vh, 56px)", maxWidth: 980 }}>
         {result.categories.map((c) => (
           <details key={c.name} className="rg-fold">
@@ -223,7 +227,11 @@ function Criteria({ result }) {
                   </span>
                   <div>
                     <div style={{ fontFamily: "var(--read)", fontSize: 16, color: "var(--d6)" }}>
-                      {k.label}
+                      {criterionPathForId(k.id) ? (
+                        <a className="rg-link" href={criterionPathForId(k.id)} style={{ color: "var(--d6)" }}>{k.label}</a>
+                      ) : (
+                        k.label
+                      )}
                       {k.value ? <span className="rg-num" style={{ fontSize: 12, color: "var(--d4)", marginLeft: 10 }}>{k.value}</span> : null}
                     </div>
                     {k.fix ? (

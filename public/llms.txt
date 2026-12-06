@@ -1,0 +1,14 @@
+# Paul AI GEO Analyzer
+
+> Paul checks web pages for Generative Engine Optimization: how well AI search and answer engines can read, understand and cite them. It scores a page from 0 to 30 across six categories and lists what to fix. Free Chrome extension, plus an online check for public pages.
+
+## Key pages
+
+- [Online check](https://geo.mauch.rocks/check): enter an address, get the score, the findings and a shareable report
+- [The criteria and how they are scored](https://geo.mauch.rocks/criteria): every criterion with its weight, why it matters and how to fix it
+- [PaulGEO crawler](https://geo.mauch.rocks/bot): what the online check requests and how to block it
+- [Chrome extension](https://chromewebstore.google.com/detail/paul-ai-geo-analyzer/eemhdjjmecfgooahgoknmolojnjmiiic): the same rules on the page in your browser, including pages behind a login
+
+## About
+
+Built by Michael Mauch at NETNODE (https://www.netnode.ch). Source code: https://github.com/MichiMauch/geo-chrome-ext

@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "prebuild": "node scripts/generate-highlights.mjs",
-    "build": "vite build",
+    "build": "vite build && node scripts/prerender-criteria.mjs",
     "preview": "vite preview",
     "highlights": "node scripts/generate-highlights.mjs"
   },

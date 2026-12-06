@@ -1104,6 +1104,7 @@ export function SiteFooter() {
           ["Changelog", "/changelog"],
           ["Tech-Changelog", "/tech-changelog"],
           ["Online check", "/check"],
+          ["Criteria", "/criteria"],
           ["Crawler", "/bot"],
           ["Privacy", "/privacy"],
           ["Legal Notice", "/legal-notice"],

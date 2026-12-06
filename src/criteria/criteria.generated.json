@@ -1,0 +1,1737 @@
+{
+  "generatedFrom": "geo-analyzer-extension",
+  "categories": [
+    {
+      "id": "contentClarity",
+      "slug": "content-clarity",
+      "name": {
+        "en": "Content Clarity & Structure",
+        "de": "Inhaltliche Klarheit & Struktur",
+        "fr": "Clarté & structure du contenu",
+        "es": "Claridad y estructura del contenido",
+        "pt": "Clareza e estrutura do conteúdo",
+        "it": "Chiarezza e struttura dei contenuti"
+      },
+      "criteria": [
+        "h1",
+        "hierarchy",
+        "scannable",
+        "readability"
+      ]
+    },
+    {
+      "id": "answerability",
+      "slug": "answerability",
+      "name": {
+        "en": "Answerability",
+        "de": "Beantwortbarkeit",
+        "fr": "Capacité de réponse",
+        "es": "Capacidad de respuesta",
+        "pt": "Capacidade de resposta",
+        "it": "Capacità di risposta"
+      },
+      "criteria": [
+        "definitions",
+        "lists",
+        "sections"
+      ]
+    },
+    {
+      "id": "trustSources",
+      "slug": "trust-sources",
+      "name": {
+        "en": "Trust & Sources",
+        "de": "Vertrauen & Quellen",
+        "fr": "Confiance & sources",
+        "es": "Confianza y fuentes",
+        "pt": "Confiança e fontes",
+        "it": "Fiducia e fonti"
+      },
+      "criteria": [
+        "author",
+        "date",
+        "sources",
+        "publisher"
+      ]
+    },
+    {
+      "id": "machineReadability",
+      "slug": "machine-readability",
+      "name": {
+        "en": "Machine Readability",
+        "de": "Maschinenlesbarkeit",
+        "fr": "Lisibilité machine",
+        "es": "Legibilidad automática",
+        "pt": "Legibilidade por máquinas",
+        "it": "Leggibilità automatica"
+      },
+      "criteria": [
+        "schema",
+        "schema_completeness",
+        "entities",
+        "semanticHtml",
+        "internalLinks",
+        "llmsTxt",
+        "robotsTxt",
+        "crawlerView",
+        "sitemap",
+        "productData",
+        "localBusiness"
+      ]
+    },
+    {
+      "id": "aiCitation",
+      "slug": "ai-citation",
+      "name": {
+        "en": "AI Citation Readiness",
+        "de": "KI-Zitierbarkeit",
+        "fr": "Citabilité IA",
+        "es": "Citabilidad IA",
+        "pt": "Citabilidade IA",
+        "it": "Citabilità IA"
+      },
+      "criteria": [
+        "facts",
+        "faq",
+        "sourcedClaims",
+        "keyInfoUpfront"
+      ]
+    },
+    {
+      "id": "onPageSeo",
+      "slug": "on-page-seo",
+      "name": {
+        "en": "On-Page SEO",
+        "de": "On-Page SEO",
+        "fr": "SEO On-Page",
+        "es": "SEO On-Page",
+        "pt": "SEO On-Page",
+        "it": "SEO On-Page"
+      },
+      "criteria": [
+        "title_quality",
+        "meta_description",
+        "image_alts",
+        "indexability",
+        "viewport",
+        "social_cards",
+        "canonical",
+        "hreflang"
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "h1",
+      "slug": "h1",
+      "category": "contentClarity",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Main topic identifiable (H1)",
+        "de": "Hauptthema erkennbar (H1)",
+        "fr": "Sujet principal identifiable (H1)",
+        "es": "Tema principal identificable (H1)",
+        "pt": "Tema principal identificável (H1)",
+        "it": "Argomento principale identificabile (H1)"
+      },
+      "why": {
+        "en": "Search engines and AI systems read the H1 as the topic of the page. It decides which question they think the page answers. Without a single, clear H1 they have to guess the topic from the rest of the text.",
+        "de": "Suchmaschinen und KI-Systeme lesen die H1 als Thema der Seite. Sie entscheidet, auf welche Frage die Seite ihrer Ansicht nach antwortet. Fehlt eine eindeutige H1, müssen sie das Thema aus dem übrigen Text erraten.",
+        "fr": "Les moteurs de recherche et les systèmes d’IA lisent le H1 comme le sujet de la page. Il détermine à quelle question la page est censée répondre. Sans H1 unique et clair, ils doivent deviner le sujet à partir du reste du texte.",
+        "es": "Los buscadores y los sistemas de IA leen el H1 como el tema de la página. De él depende a qué pregunta creen que responde la página. Sin un único H1 claro, tienen que adivinar el tema a partir del resto del texto.",
+        "pt": "Os motores de busca e os sistemas de IA leem o H1 como o tema da página. É ele que decide a que pergunta acham que a página responde. Sem um único H1 claro, têm de adivinhar o tema a partir do resto do texto.",
+        "it": "I motori di ricerca e i sistemi di IA leggono l’H1 come argomento della pagina. Da esso dipende a quale domanda, secondo loro, risponde la pagina. Senza un unico H1 chiaro devono indovinare l’argomento dal resto del testo."
+      },
+      "fix": {
+        "en": "Give the page exactly one H1 that names the topic in plain words, e.g. \"Electricity supply in Switzerland: questions and answers\". In most CMSs this is the page title or the \"Heading 1\" format in the editor. If the template shows the title without H1 markup, the web agency has to change the template. An example is in the recommendations above.",
+        "de": "Geben Sie der Seite genau eine H1, die das Thema in einfachen Worten nennt, z. B. «Stromversorgung der Schweiz: Fragen und Antworten». In den meisten CMS ist das der Seitentitel oder das Format «Überschrift 1» im Editor. Gibt das Template den Titel ohne H1-Auszeichnung aus, muss die Webagentur das Template anpassen. Ein Beispiel finden Sie oben bei den Empfehlungen.",
+        "fr": "Donnez à la page exactement un H1 qui nomme le sujet en mots simples, p. ex. « Approvisionnement en électricité en Suisse : questions et réponses ». Dans la plupart des CMS, c’est le titre de la page ou le format « Titre 1 » de l’éditeur. Si le gabarit affiche le titre sans balise H1, l’agence web doit adapter le gabarit. Un exemple figure dans les recommandations ci-dessus.",
+        "es": "Dé a la página exactamente un H1 que nombre el tema con palabras sencillas, p. ej. «Suministro eléctrico en Suiza: preguntas y respuestas». En la mayoría de los CMS es el título de la página o el formato «Título 1» del editor. Si la plantilla muestra el título sin la etiqueta H1, la agencia web tiene que adaptar la plantilla. Encontrará un ejemplo en las recomendaciones de arriba.",
+        "pt": "Dê à página exatamente um H1 que nomeie o tema em palavras simples, p. ex. «Abastecimento de eletricidade na Suíça: perguntas e respostas». Na maioria dos CMS é o título da página ou o formato «Título 1» do editor. Se o modelo mostrar o título sem a marcação H1, a agência web tem de ajustar o modelo. Encontra um exemplo nas recomendações acima.",
+        "it": "Date alla pagina esattamente un H1 che nomini l’argomento con parole semplici, p. es. «Approvvigionamento elettrico in Svizzera: domande e risposte». Nella maggior parte dei CMS è il titolo della pagina o il formato «Titolo 1» dell’editor. Se il template mostra il titolo senza il markup H1, l’agenzia web deve adattare il template. Trovate un esempio nelle raccomandazioni qui sopra."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Single, descriptive H1 (the main topic of the page) -->\n<h1>{{MAIN_TOPIC_AS_HEADLINE}}</h1>\n\n<p>{{ONE_SENTENCE_SUMMARY_OF_PAGE}}</p>",
+        "note": "Exactly one H1 per page that names the main topic in plain language."
+      }
+    },
+    {
+      "id": "hierarchy",
+      "slug": "hierarchy",
+      "category": "contentClarity",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Clean H1-H3 hierarchy",
+        "de": "Saubere H1-H3-Hierarchie",
+        "fr": "Hiérarchie H1-H3 propre",
+        "es": "Jerarquía H1-H3 limpia",
+        "pt": "Hierarquia H1-H3 limpa",
+        "it": "Gerarchia H1-H3 pulita"
+      },
+      "why": {
+        "en": "Headings form the table of contents of a page. AI systems use it to cut the page into sections and to know which paragraph belongs to which topic. A jump from H1 straight to H3, or several H1s, breaks that table of contents.",
+        "de": "Überschriften bilden das Inhaltsverzeichnis einer Seite. KI-Systeme zerlegen die Seite damit in Abschnitte und erkennen, welcher Absatz zu welchem Thema gehört. Ein Sprung von H1 direkt zu H3 oder mehrere H1 bringen dieses Inhaltsverzeichnis durcheinander.",
+        "fr": "Les titres forment la table des matières d’une page. Les systèmes d’IA s’en servent pour découper la page en sections et savoir quel paragraphe appartient à quel sujet. Un saut direct de H1 à H3, ou plusieurs H1, brouille cette table des matières.",
+        "es": "Los encabezados forman el índice de una página. Los sistemas de IA lo usan para dividir la página en secciones y saber qué párrafo pertenece a qué tema. Un salto de H1 directamente a H3, o varios H1, desordenan ese índice.",
+        "pt": "Os títulos formam o índice de uma página. Os sistemas de IA usam-no para dividir a página em secções e saber que parágrafo pertence a que tema. Um salto de H1 diretamente para H3, ou vários H1, baralham esse índice.",
+        "it": "I titoli formano l’indice di una pagina. I sistemi di IA lo usano per dividere la pagina in sezioni e capire quale paragrafo appartiene a quale argomento. Un salto da H1 direttamente a H3, o più H1, scompigliano questo indice."
+      },
+      "fix": {
+        "en": "Use the levels in order: one H1, H2 for the main sections, H3 only inside an H2 section. Headings often get their level because of how they look; choose the level by meaning and adjust the look with styles instead. The editorial team can fix headings in the text editor. Elements that come from the template, such as an \"At a glance\" box or a sidebar, have to be changed by the web agency. The extension highlights the affected headings on the page.",
+        "de": "Verwenden Sie die Ebenen der Reihe nach: eine H1, H2 für die Hauptabschnitte, H3 nur innerhalb eines H2-Abschnitts. Oft wird die Ebene nach dem Aussehen gewählt; wählen Sie sie nach der Bedeutung und passen Sie das Aussehen über Stile an. Überschriften im Text kann die Redaktion im Editor korrigieren. Elemente aus dem Template, etwa eine Box «Auf einen Blick» oder eine Seitenleiste, muss die Webagentur anpassen. Die Erweiterung markiert die betroffenen Überschriften direkt auf der Seite.",
+        "fr": "Utilisez les niveaux dans l’ordre : un H1, des H2 pour les sections principales, des H3 uniquement à l’intérieur d’une section H2. Le niveau est souvent choisi pour l’apparence ; choisissez-le selon le sens et réglez l’apparence avec les styles. La rédaction peut corriger les titres du texte dans l’éditeur. Les éléments issus du gabarit, comme un encadré « En bref » ou une barre latérale, doivent être modifiés par l’agence web. L’extension met en évidence les titres concernés sur la page.",
+        "es": "Use los niveles en orden: un H1, H2 para las secciones principales y H3 solo dentro de una sección H2. A menudo el nivel se elige por el aspecto; elíjalo por el significado y ajuste el aspecto con estilos. El equipo de redacción puede corregir los encabezados del texto en el editor. Los elementos que vienen de la plantilla, como un recuadro «De un vistazo» o una barra lateral, debe cambiarlos la agencia web. La extensión resalta los encabezados afectados en la página.",
+        "pt": "Use os níveis por ordem: um H1, H2 para as secções principais e H3 apenas dentro de uma secção H2. Muitas vezes o nível é escolhido pelo aspeto; escolha-o pelo significado e ajuste o aspeto com estilos. A equipa editorial pode corrigir os títulos do texto no editor. Os elementos que vêm do modelo, como uma caixa «Em resumo» ou uma barra lateral, têm de ser alterados pela agência web. A extensão destaca os títulos afetados na página.",
+        "it": "Usate i livelli in ordine: un H1, H2 per le sezioni principali, H3 solo all’interno di una sezione H2. Spesso il livello viene scelto per l’aspetto; sceglietelo in base al significato e regolate l’aspetto con gli stili. La redazione può correggere i titoli del testo nell’editor. Gli elementi che provengono dal template, come un riquadro «In breve» o una barra laterale, deve modificarli l’agenzia web. L’estensione evidenzia i titoli interessati direttamente sulla pagina."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "scannable",
+      "slug": "scannable",
+      "category": "contentClarity",
+      "weight": 2,
+      "when": null,
+      "name": {
+        "en": "Logically structured & scannable",
+        "de": "Logisch strukturiert & scannbar",
+        "fr": "Structuré logiquement & scannable",
+        "es": "Estructurado lógicamente y escaneable",
+        "pt": "Estruturado logicamente e escaneável",
+        "it": "Strutturato logicamente e scansionabile"
+      },
+      "why": {
+        "en": "AI systems quote short, self-contained passages. Short paragraphs, lists and a subheading every few blocks give them clean pieces to take. A wall of text, or headings with nothing under them, gives them nothing to quote.",
+        "de": "KI-Systeme zitieren kurze, in sich geschlossene Textstellen. Kurze Absätze, Listen und regelmässige Zwischenüberschriften liefern ihnen saubere Stücke zum Übernehmen. Eine Textwand oder Überschriften ohne Text darunter liefern nichts, was sich zitieren lässt.",
+        "fr": "Les systèmes d’IA citent des passages courts et autonomes. Des paragraphes courts, des listes et des sous-titres réguliers leur fournissent des morceaux nets à reprendre. Un bloc de texte compact, ou des titres sans texte, ne leur donnent rien à citer.",
+        "es": "Los sistemas de IA citan pasajes cortos y autónomos. Párrafos cortos, listas y subtítulos frecuentes les dan piezas limpias que pueden tomar. Un muro de texto, o encabezados sin nada debajo, no les dan nada que citar.",
+        "pt": "Os sistemas de IA citam passagens curtas e autónomas. Parágrafos curtos, listas e subtítulos regulares dão-lhes peças limpas para aproveitar. Um bloco de texto compacto, ou títulos sem nada por baixo, não lhes dão nada para citar.",
+        "it": "I sistemi di IA citano passaggi brevi e autonomi. Paragrafi brevi, elenchi e sottotitoli regolari forniscono loro pezzi puliti da riprendere. Un muro di testo, o titoli senza nulla sotto, non danno loro niente da citare."
+      },
+      "fix": {
+        "en": "Break long paragraphs into 2 to 4 sentences with one idea each. Turn enumerations into lists and add a subheading every 2 to 5 paragraphs. The editorial team can do this in the CMS text editor.",
+        "de": "Teilen Sie lange Absätze in 2 bis 4 Sätze mit je einem Gedanken. Machen Sie aus Aufzählungen im Fliesstext Listen und setzen Sie alle 2 bis 5 Absätze eine Zwischenüberschrift. Das kann die Redaktion im Texteditor des CMS erledigen.",
+        "fr": "Découpez les longs paragraphes en 2 à 4 phrases, une idée chacune. Transformez les énumérations en listes et ajoutez un sous-titre tous les 2 à 5 paragraphes. La rédaction peut le faire dans l’éditeur du CMS.",
+        "es": "Divida los párrafos largos en 2 a 4 frases, con una idea cada una. Convierta las enumeraciones en listas y añada un subtítulo cada 2 a 5 párrafos. El equipo de redacción puede hacerlo en el editor del CMS.",
+        "pt": "Divida os parágrafos longos em 2 a 4 frases, com uma ideia cada. Transforme enumerações em listas e acrescente um subtítulo a cada 2 a 5 parágrafos. A equipa editorial pode fazê-lo no editor do CMS.",
+        "it": "Dividete i paragrafi lunghi in 2–4 frasi, con un’idea ciascuna. Trasformate le enumerazioni in elenchi e aggiungete un sottotitolo ogni 2–5 paragrafi. La redazione può farlo nell’editor del CMS."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "readability",
+      "slug": "readability",
+      "category": "contentClarity",
+      "weight": 1,
+      "when": null,
+      "name": {
+        "en": "Readability",
+        "de": "Lesbarkeit",
+        "fr": "Lisibilité",
+        "es": "Legibilidad",
+        "pt": "Legibilidade",
+        "it": "Leggibilità"
+      },
+      "why": {
+        "en": "AI systems prefer passages they can quote without rewriting. Short sentences and common words make a statement easy to lift out and easy to understand for every reader. Long sentences full of technical terms get paraphrased or skipped.",
+        "de": "KI-Systeme bevorzugen Textstellen, die sie ohne Umformulieren zitieren können. Kurze Sätze und geläufige Wörter machen eine Aussage leicht übernehmbar und für alle Leserinnen und Leser verständlich. Lange Sätze voller Fachwörter werden umschrieben oder übergangen.",
+        "fr": "Les systèmes d’IA préfèrent les passages qu’ils peuvent citer sans les reformuler. Des phrases courtes et des mots courants rendent une affirmation facile à reprendre et compréhensible pour tous les lecteurs. Les longues phrases chargées de termes techniques sont paraphrasées ou ignorées.",
+        "es": "Los sistemas de IA prefieren pasajes que pueden citar sin reescribirlos. Las frases cortas y las palabras comunes hacen que una afirmación sea fácil de tomar y de entender para cualquier lector. Las frases largas llenas de tecnicismos se parafrasean o se omiten.",
+        "pt": "Os sistemas de IA preferem passagens que podem citar sem reformular. Frases curtas e palavras comuns tornam uma afirmação fácil de aproveitar e de compreender para qualquer leitor. Frases longas cheias de termos técnicos são parafraseadas ou ignoradas.",
+        "it": "I sistemi di IA preferiscono passaggi che possono citare senza riformularli. Frasi brevi e parole comuni rendono un’affermazione facile da riprendere e comprensibile per ogni lettore. Le frasi lunghe piene di termini tecnici vengono parafrasate o saltate."
+      },
+      "fix": {
+        "en": "Shorten sentences to about 15 words, one statement each. Replace long words and jargon where you can, or explain them once. Start with the hardest paragraph named above. The editorial team can do this in the CMS; no technical change is needed.",
+        "de": "Kürzen Sie Sätze auf etwa 15 Wörter mit je einer Aussage. Ersetzen Sie lange zusammengesetzte Wörter und Fachbegriffe, wo es geht, oder erklären Sie sie einmal. Beginnen Sie mit dem oben genannten schwierigsten Absatz. Das erledigt die Redaktion im CMS, technisch muss nichts geändert werden.",
+        "fr": "Raccourcissez les phrases à environ 15 mots, une affirmation chacune. Remplacez les mots longs et le jargon quand c’est possible, ou expliquez-les une fois. Commencez par le paragraphe le plus difficile indiqué ci-dessus. La rédaction peut le faire dans le CMS ; aucune modification technique n’est nécessaire.",
+        "es": "Acorte las frases a unas 15 palabras, con una afirmación cada una. Sustituya palabras largas y jerga cuando pueda, o explíquelas una vez. Empiece por el párrafo más difícil indicado arriba. El equipo de redacción puede hacerlo en el CMS; no hace falta ningún cambio técnico.",
+        "pt": "Encurte as frases para cerca de 15 palavras, com uma afirmação cada. Substitua palavras longas e jargão sempre que possível, ou explique-os uma vez. Comece pelo parágrafo mais difícil indicado acima. A equipa editorial pode fazê-lo no CMS; não é necessária nenhuma alteração técnica.",
+        "it": "Accorciate le frasi a circa 15 parole, con un’affermazione ciascuna. Sostituite parole lunghe e gergo dove possibile, oppure spiegateli una volta. Iniziate dal paragrafo più difficile indicato sopra. La redazione può farlo nel CMS; non serve alcuna modifica tecnica."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "definitions",
+      "slug": "definitions",
+      "category": "answerability",
+      "weight": 2,
+      "when": null,
+      "name": {
+        "en": "Direct answers/definitions",
+        "de": "Direkte Antworten/Definitionen",
+        "fr": "Réponses directes/définitions",
+        "es": "Respuestas directas/definiciones",
+        "pt": "Respostas diretas/definições",
+        "it": "Risposte dirette/definizioni"
+      },
+      "why": {
+        "en": "People ask AI systems questions such as \"What is …?\" or \"How much does … cost?\". The systems quote the sentence that answers the question in one go. A question heading with a clear statement right below it, or a sentence like \"A heat pump is a device that …\", is exactly that kind of sentence.",
+        "de": "Menschen stellen KI-Systemen Fragen wie «Was ist …?» oder «Wie viel kostet …?». Die Systeme zitieren den Satz, der die Frage in einem Zug beantwortet. Eine Frage-Überschrift mit einer klaren Aussage direkt darunter oder ein Satz wie «Eine Wärmepumpe ist ein Gerät, das …» ist genau so ein Satz.",
+        "fr": "Les gens posent aux systèmes d’IA des questions comme « Qu’est-ce que … ? » ou « Combien coûte … ? ». Les systèmes citent la phrase qui répond à la question d’un seul coup. Un titre en forme de question suivi d’une affirmation claire, ou une phrase comme « Une pompe à chaleur est un appareil qui … », est exactement ce type de phrase.",
+        "es": "La gente hace a los sistemas de IA preguntas como «¿Qué es …?» o «¿Cuánto cuesta …?». Los sistemas citan la frase que responde a la pregunta de una vez. Un encabezado en forma de pregunta con una afirmación clara justo debajo, o una frase como «Una bomba de calor es un aparato que …», es exactamente ese tipo de frase.",
+        "pt": "As pessoas fazem aos sistemas de IA perguntas como «O que é …?» ou «Quanto custa …?». Os sistemas citam a frase que responde à pergunta de uma só vez. Um título em forma de pergunta com uma afirmação clara logo abaixo, ou uma frase como «Uma bomba de calor é um aparelho que …», é exatamente esse tipo de frase.",
+        "it": "Le persone fanno ai sistemi di IA domande come «Che cos’è …?» o «Quanto costa …?». I sistemi citano la frase che risponde alla domanda in un colpo solo. Un titolo in forma di domanda con un’affermazione chiara subito sotto, o una frase come «Una pompa di calore è un apparecchio che …», è esattamente questo tipo di frase."
+      },
+      "fix": {
+        "en": "Answer each question in the first sentence below its heading, as a complete statement, e.g. \"Switzerland gets about 60% of its electricity from hydropower.\" Then add the details. Define key terms once in a sentence like \"X is …\". The editorial team can do this in the CMS; an example is in the recommendations above.",
+        "de": "Beantworten Sie jede Frage im ersten Satz unter der Überschrift mit einer vollständigen Aussage, z. B. «Die Schweiz deckt rund 60 % ihres Strombedarfs mit Wasserkraft.» Danach folgen die Details. Definieren Sie wichtige Begriffe einmal in einem Satz wie «X ist …». Das kann die Redaktion im CMS erledigen; ein Beispiel finden Sie oben bei den Empfehlungen.",
+        "fr": "Répondez à chaque question dans la première phrase sous son titre, par une affirmation complète, p. ex. « La Suisse tire environ 60 % de son électricité de l’hydraulique. » Ajoutez ensuite les détails. Définissez une fois les termes importants dans une phrase du type « X est … ». La rédaction peut le faire dans le CMS ; un exemple figure dans les recommandations ci-dessus.",
+        "es": "Responda cada pregunta en la primera frase bajo su encabezado, con una afirmación completa, p. ej. «Suiza obtiene alrededor del 60 % de su electricidad de la energía hidráulica.» Después añada los detalles. Defina una vez los términos clave en una frase del tipo «X es …». El equipo de redacción puede hacerlo en el CMS; encontrará un ejemplo en las recomendaciones de arriba.",
+        "pt": "Responda a cada pergunta na primeira frase abaixo do título, com uma afirmação completa, p. ex. «A Suíça obtém cerca de 60 % da sua eletricidade da energia hídrica.» Depois acrescente os pormenores. Defina uma vez os termos importantes numa frase do tipo «X é …». A equipa editorial pode fazê-lo no CMS; encontra um exemplo nas recomendações acima.",
+        "it": "Rispondete a ogni domanda nella prima frase sotto il titolo, con un’affermazione completa, p. es. «La Svizzera ricava circa il 60 % della sua elettricità dall’energia idroelettrica.» Poi aggiungete i dettagli. Definite una volta i termini chiave in una frase del tipo «X è …». La redazione può farlo nel CMS; trovate un esempio nelle raccomandazioni qui sopra."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Direct definition that AI can quote verbatim -->\n<section>\n  <h2>What is {{TERM}}?</h2>\n  <p>\n    <strong>{{TERM}}</strong> is {{ONE_SENTENCE_DEFINITION}}.\n    {{ELABORATING_SENTENCE}}.\n  </p>\n</section>",
+        "note": "Answer \"What is X?\" in one sentence — AI will quote it."
+      }
+    },
+    {
+      "id": "lists",
+      "slug": "lists",
+      "category": "answerability",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Lists, enumerations & tables",
+        "de": "Listen, Aufzählungen & Tabellen",
+        "fr": "Listes, énumérations & tableaux",
+        "es": "Listas, enumeraciones y tablas",
+        "pt": "Listas, enumerações e tabelas",
+        "it": "Elenchi, enumerazioni e tabelle"
+      },
+      "why": {
+        "en": "Lists mark items, steps and options as separate units. AI systems take them over directly, for example as \"the 3 steps to …\" in an answer. The same content in running text has to be pulled apart first and is quoted less often. Data tables with header cells count as well: comparisons and figures in rows and named columns are quoted almost word for word.",
+        "de": "Listen kennzeichnen Punkte, Schritte und Optionen als einzelne Einheiten. KI-Systeme übernehmen sie direkt, etwa als «die 3 Schritte zu …» in einer Antwort. Derselbe Inhalt im Fliesstext muss erst auseinandergenommen werden und wird seltener zitiert. Datentabellen mit Kopfzellen zählen ebenfalls: Vergleiche und Zahlen in Zeilen und benannten Spalten werden fast wörtlich übernommen.",
+        "fr": "Les listes présentent les éléments, étapes et options comme des unités séparées. Les systèmes d’IA les reprennent directement, par exemple sous la forme « les 3 étapes pour … » dans une réponse. Le même contenu en texte courant doit d’abord être décomposé et il est moins souvent cité. Les tableaux de données avec en-têtes comptent aussi : comparaisons et chiffres en lignes et colonnes nommées sont repris presque mot pour mot.",
+        "es": "Las listas marcan elementos, pasos y opciones como unidades separadas. Los sistemas de IA las toman directamente, por ejemplo como «los 3 pasos para …» en una respuesta. El mismo contenido en texto corrido tiene que desmontarse primero y se cita menos. Las tablas de datos con encabezados también cuentan: comparaciones y cifras en filas y columnas con nombre se retoman casi literalmente.",
+        "pt": "As listas marcam itens, passos e opções como unidades separadas. Os sistemas de IA aproveitam-nas diretamente, por exemplo como «os 3 passos para …» numa resposta. O mesmo conteúdo em texto corrido tem de ser desmontado primeiro e é citado com menos frequência. As tabelas de dados com cabeçalhos também contam: comparações e números em linhas e colunas com nome são retomados quase palavra por palavra.",
+        "it": "Gli elenchi presentano voci, passaggi e opzioni come unità separate. I sistemi di IA li riprendono direttamente, per esempio come «i 3 passaggi per …» in una risposta. Lo stesso contenuto in testo continuo va prima scomposto e viene citato meno spesso. Contano anche le tabelle di dati con intestazioni: confronti e cifre in righe e colonne con un nome vengono ripresi quasi alla lettera."
+      },
+      "fix": {
+        "en": "Where the text names several items, steps or options, set them as a list with the list button in the CMS editor: bullets for items, numbers for steps. Lines that only start with a dash or a number typed by hand do not count as a list. An example is in the recommendations above.",
+        "de": "Wo der Text mehrere Punkte, Schritte oder Optionen aufzählt, setzen Sie sie mit der Listen-Schaltfläche im CMS-Editor als Liste: Aufzählungszeichen für Punkte, Nummern für Schritte. Zeilen, die nur mit einem von Hand getippten Strich oder einer Zahl beginnen, zählen nicht als Liste. Ein Beispiel finden Sie oben bei den Empfehlungen.",
+        "fr": "Lorsque le texte énumère plusieurs éléments, étapes ou options, mettez-les en liste avec le bouton de liste de l’éditeur du CMS : puces pour les éléments, numéros pour les étapes. Les lignes qui commencent simplement par un tiret ou un chiffre tapé à la main ne comptent pas comme une liste. Un exemple figure dans les recommandations ci-dessus.",
+        "es": "Cuando el texto enumere varios elementos, pasos u opciones, póngalos como lista con el botón de lista del editor del CMS: viñetas para elementos, números para pasos. Las líneas que solo empiezan con un guion o un número escrito a mano no cuentan como lista. Encontrará un ejemplo en las recomendaciones de arriba.",
+        "pt": "Quando o texto enumera vários itens, passos ou opções, formate-os como lista com o botão de lista do editor do CMS: marcadores para itens, números para passos. Linhas que apenas começam com um travessão ou um número escrito à mão não contam como lista. Encontra um exemplo nas recomendações acima.",
+        "it": "Dove il testo elenca più voci, passaggi o opzioni, impostateli come elenco con il pulsante elenco dell’editor del CMS: punti per le voci, numeri per i passaggi. Le righe che iniziano solo con un trattino o un numero digitato a mano non contano come elenco. Trovate un esempio nelle raccomandazioni qui sopra."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Structured list with title + description per item -->\n<h2>{{LIST_HEADING}}</h2>\n<ul>\n  <li><strong>{{ITEM_1_TITLE}}:</strong> {{ITEM_1_DESCRIPTION}}</li>\n  <li><strong>{{ITEM_2_TITLE}}:</strong> {{ITEM_2_DESCRIPTION}}</li>\n  <li><strong>{{ITEM_3_TITLE}}:</strong> {{ITEM_3_DESCRIPTION}}</li>\n</ul>",
+        "note": "Bullet lists make structured info easy for AI to extract."
+      }
+    },
+    {
+      "id": "sections",
+      "slug": "sections",
+      "category": "answerability",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Structured sections",
+        "de": "Strukturierte Abschnitte",
+        "fr": "Sections structurées",
+        "es": "Secciones estructuradas",
+        "pt": "Seções estruturadas",
+        "it": "Sezioni strutturate"
+      },
+      "why": {
+        "en": "AI systems answer from single sections, not from the whole page. A section with a clear subheading and some text below it is a ready-made answer to one question. Headings without text, or text without headings, give them no such unit.",
+        "de": "KI-Systeme antworten aus einzelnen Abschnitten, nicht aus der ganzen Seite. Ein Abschnitt mit klarer Zwischenüberschrift und etwas Text darunter ist eine fertige Antwort auf eine Frage. Überschriften ohne Text oder Text ohne Überschriften bieten ihnen keine solche Einheit.",
+        "fr": "Les systèmes d’IA répondent à partir de sections isolées, pas de la page entière. Une section avec un sous-titre clair et un peu de texte en dessous est une réponse toute prête à une question. Des titres sans texte, ou du texte sans titres, ne leur offrent pas une telle unité.",
+        "es": "Los sistemas de IA responden a partir de secciones sueltas, no de la página entera. Una sección con un subtítulo claro y algo de texto debajo es una respuesta lista para una pregunta. Los encabezados sin texto, o el texto sin encabezados, no les ofrecen esa unidad.",
+        "pt": "Os sistemas de IA respondem a partir de secções isoladas, não da página inteira. Uma secção com um subtítulo claro e algum texto por baixo é uma resposta pronta a uma pergunta. Títulos sem texto, ou texto sem títulos, não lhes oferecem essa unidade.",
+        "it": "I sistemi di IA rispondono a partire da singole sezioni, non dall’intera pagina. Una sezione con un sottotitolo chiaro e un po’ di testo sotto è una risposta pronta a una domanda. Titoli senza testo, o testo senza titoli, non offrono loro questa unità."
+      },
+      "fix": {
+        "en": "Split the text into sections of about 150 to 300 words, each with an H2 subheading that names its topic. The editorial team can do this in the CMS editor; an example is in the recommendations above.",
+        "de": "Gliedern Sie den Text in Abschnitte von etwa 150 bis 300 Wörtern, jeder mit einer H2-Zwischenüberschrift, die sein Thema nennt. Das kann die Redaktion im CMS-Editor erledigen; ein Beispiel finden Sie oben bei den Empfehlungen.",
+        "fr": "Découpez le texte en sections d’environ 150 à 300 mots, chacune avec un sous-titre H2 qui nomme son sujet. La rédaction peut le faire dans l’éditeur du CMS ; un exemple figure dans les recommandations ci-dessus.",
+        "es": "Divida el texto en secciones de unas 150 a 300 palabras, cada una con un subtítulo H2 que nombre su tema. El equipo de redacción puede hacerlo en el editor del CMS; encontrará un ejemplo en las recomendaciones de arriba.",
+        "pt": "Divida o texto em secções de cerca de 150 a 300 palavras, cada uma com um subtítulo H2 que nomeie o seu tema. A equipa editorial pode fazê-lo no editor do CMS; encontra um exemplo nas recomendações acima.",
+        "it": "Dividete il testo in sezioni di circa 150–300 parole, ognuna con un sottotitolo H2 che ne nomini l’argomento. La redazione può farlo nell’editor del CMS; trovate un esempio nelle raccomandazioni qui sopra."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Article divided into clearly themed sections -->\n<article>\n  <h1>{{MAIN_TOPIC}}</h1>\n\n  <section>\n    <h2>{{ASPECT_1}}</h2>\n    <p>{{CONTENT_ABOUT_ASPECT_1}}</p>\n  </section>\n\n  <section>\n    <h2>{{ASPECT_2}}</h2>\n    <p>{{CONTENT_ABOUT_ASPECT_2}}</p>\n  </section>\n\n  <section>\n    <h2>{{ASPECT_3}}</h2>\n    <p>{{CONTENT_ABOUT_ASPECT_3}}</p>\n  </section>\n</article>",
+        "note": "Each section ~150-300 words around one clearly named aspect."
+      }
+    },
+    {
+      "id": "author",
+      "slug": "author",
+      "category": "trustSources",
+      "weight": 2,
+      "when": "Articles and content pages",
+      "name": {
+        "en": "Author/organization identifiable",
+        "de": "Autor/Organisation erkennbar",
+        "fr": "Auteur/organisation identifiable",
+        "es": "Autor/organización identificable",
+        "pt": "Autor/organização identificável",
+        "it": "Autore/organizzazione identificabile"
+      },
+      "why": {
+        "en": "Search engines and AI systems look at who stands behind a text. A named author or responsible organization makes the content verifiable and raises the chance that it is cited as a trustworthy source.",
+        "de": "Suchmaschinen und KI-Systeme achten darauf, wer hinter einem Text steht. Ein genannter Autor oder eine verantwortliche Organisation macht den Inhalt nachprüfbar und erhöht die Chance, dass er als vertrauenswürdige Quelle zitiert wird.",
+        "fr": "Les moteurs de recherche et les systèmes d’IA regardent qui se trouve derrière un texte. Un auteur ou une organisation responsable identifiable rend le contenu vérifiable et augmente les chances qu’il soit cité comme source fiable.",
+        "es": "Los buscadores y los sistemas de IA se fijan en quién está detrás de un texto. Un autor u organización responsable identificable hace que el contenido sea verificable y aumenta la probabilidad de que se cite como fuente fiable.",
+        "pt": "Os motores de busca e os sistemas de IA observam quem está por trás de um texto. Um autor ou uma organização responsável identificável torna o conteúdo verificável e aumenta a probabilidade de ser citado como fonte confiável.",
+        "it": "I motori di ricerca e i sistemi di IA guardano a chi sta dietro un testo. Un autore o un’organizzazione responsabile riconoscibile rende il contenuto verificabile e aumenta la probabilità che venga citato come fonte affidabile."
+      },
+      "fix": {
+        "en": "Show the author visibly above or below the text (“By First Last”), ideally linked to an author page. The editorial team enters the name in the CMS; the web agency sets up once in the template that it is also written into the meta tag and the Schema.org data. A template is under “Recommendations” → “Show snippet”.",
+        "de": "Nennen Sie den Autor sichtbar über oder unter dem Text («Von Vorname Name»), idealerweise mit Link auf eine Autorenseite. Die Redaktion erfasst den Namen im CMS; dass er zusätzlich im Meta-Tag und in den Schema.org-Daten landet, richtet die Webagentur einmal im Template ein. Eine Vorlage finden Sie unter «Empfehlungen» → «Snippet anzeigen».",
+        "fr": "Affichez l’auteur de manière visible au-dessus ou au-dessous du texte (« Par Prénom Nom »), idéalement avec un lien vers une page d’auteur. La rédaction saisit le nom dans le CMS ; l’agence web configure une fois dans le gabarit qu’il soit aussi repris dans la balise meta et les données Schema.org. Un modèle se trouve sous « Recommandations » → « Afficher le snippet ».",
+        "es": "Muestre el autor de forma visible encima o debajo del texto («Por Nombre Apellido»), idealmente con un enlace a una página de autor. La redacción introduce el nombre en el CMS; la agencia web configura una vez en la plantilla que también se incluya en la metaetiqueta y en los datos Schema.org. Encontrará una plantilla en «Recomendaciones» → «Mostrar snippet».",
+        "pt": "Mostre o autor de forma visível acima ou abaixo do texto (“Por Nome Sobrenome”), idealmente com link para uma página de autor. A equipa editorial insere o nome no CMS; a agência web configura uma vez no template que ele também conste na meta tag e nos dados Schema.org. Encontra um modelo em “Recomendações” → “Mostrar snippet”.",
+        "it": "Indichi l’autore in modo visibile sopra o sotto il testo («Di Nome Cognome»), idealmente con un link a una pagina dell’autore. La redazione inserisce il nome nel CMS; l’agenzia web imposta una volta nel template che venga ripreso anche nel meta tag e nei dati Schema.org. Trova un modello in «Raccomandazioni» → «Mostra snippet»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Author markup: meta + visible byline + Person schema -->\n<meta name=\"author\" content=\"{{AUTHOR_NAME}}\">\n\n<article>\n  <header>\n    <h1>{{HEADLINE}}</h1>\n    <p class=\"byline\">\n      by <a rel=\"author\" href=\"{{AUTHOR_URL}}\">{{AUTHOR_NAME}}</a>\n    </p>\n  </header>\n</article>\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Person\",\n  \"name\": \"{{AUTHOR_NAME}}\",\n  \"url\": \"{{AUTHOR_URL}}\",\n  \"jobTitle\": \"{{AUTHOR_JOB_TITLE}}\",\n  \"worksFor\": { \"@type\": \"Organization\", \"name\": \"{{ORG_NAME}}\" }\n}\n</script>",
+        "note": "Make the author visible in the article AND in Schema.org metadata."
+      }
+    },
+    {
+      "id": "date",
+      "slug": "date",
+      "category": "trustSources",
+      "weight": 1.5,
+      "when": "Articles and content pages",
+      "name": {
+        "en": "Timeliness (date present)",
+        "de": "Aktualität (Datum vorhanden)",
+        "fr": "Actualité (date présente)",
+        "es": "Actualidad (fecha presente)",
+        "pt": "Atualidade (data presente)",
+        "it": "Attualità (data presente)"
+      },
+      "why": {
+        "en": "AI systems and search engines prefer current content, especially for figures, prices and laws. Without a date they cannot judge whether the information is still valid. A modification date shows that the page is maintained. A visible update date counts fully; one that is only in the page code counts 70 %.",
+        "de": "KI-Systeme und Suchmaschinen bevorzugen aktuelle Inhalte, besonders bei Zahlen, Preisen und Gesetzen. Ohne Datum können sie nicht einschätzen, ob die Angaben noch stimmen. Ein Änderungsdatum zeigt, dass die Seite gepflegt wird. Ein sichtbares Aktualisierungsdatum zählt voll, eines nur im Seitencode zu 70 %.",
+        "fr": "Les systèmes d’IA et les moteurs de recherche privilégient les contenus récents, surtout pour les chiffres, les prix et les lois. Sans date, ils ne peuvent pas juger si les informations sont encore valables. Une date de modification montre que la page est entretenue. Une date de mise à jour visible compte pleinement ; une date seulement dans le code compte à 70 %.",
+        "es": "Los sistemas de IA y los buscadores prefieren contenidos actuales, sobre todo en cifras, precios y leyes. Sin fecha no pueden valorar si la información sigue siendo válida. Una fecha de modificación muestra que la página se mantiene. Una fecha de actualización visible cuenta entera; una que solo está en el código cuenta un 70 %.",
+        "pt": "Os sistemas de IA e os motores de busca preferem conteúdos atuais, sobretudo em números, preços e leis. Sem data, não conseguem avaliar se a informação ainda é válida. Uma data de modificação mostra que a página é mantida. Uma data de atualização visível conta por inteiro; uma apenas no código conta 70 %.",
+        "it": "I sistemi di IA e i motori di ricerca preferiscono contenuti attuali, soprattutto per cifre, prezzi e leggi. Senza data non possono valutare se le informazioni sono ancora valide. Una data di modifica mostra che la pagina viene curata. Una data di aggiornamento visibile conta per intero; una solo nel codice conta il 70 %."
+      },
+      "fix": {
+        "en": "Show the publication date next to the text, and the modification date after revisions. The web agency also outputs both dates machine-readably in the template (Schema.org “datePublished” and “dateModified”). A template is under “Recommendations” → “Show snippet”.",
+        "de": "Zeigen Sie das Veröffentlichungsdatum beim Text an und nach Überarbeitungen auch das Änderungsdatum. Die Webagentur gibt beide Daten im Template zusätzlich maschinenlesbar aus (Schema.org «datePublished» und «dateModified»). Eine Vorlage finden Sie unter «Empfehlungen» → «Snippet anzeigen».",
+        "fr": "Affichez la date de publication près du texte et, après une révision, la date de modification. L’agence web publie aussi les deux dates de manière lisible par les machines dans le gabarit (Schema.org « datePublished » et « dateModified »). Un modèle se trouve sous « Recommandations » → « Afficher le snippet ».",
+        "es": "Muestre la fecha de publicación junto al texto y, tras una revisión, también la fecha de modificación. La agencia web publica además ambas fechas de forma legible por máquinas en la plantilla (Schema.org «datePublished» y «dateModified»). Encontrará una plantilla en «Recomendaciones» → «Mostrar snippet».",
+        "pt": "Mostre a data de publicação junto ao texto e, após revisões, também a data de modificação. A agência web publica ainda ambas as datas de forma legível por máquinas no template (Schema.org “datePublished” e “dateModified”). Encontra um modelo em “Recomendações” → “Mostrar snippet”.",
+        "it": "Mostri la data di pubblicazione accanto al testo e, dopo una revisione, anche la data di modifica. L’agenzia web pubblica inoltre entrambe le date in forma leggibile dalle macchine nel template (Schema.org «datePublished» e «dateModified»). Trova un modello in «Raccomandazioni» → «Mostra snippet»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Publish + modified date (ISO 8601) -->\n<meta property=\"article:published_time\" content=\"{{PUBLISH_DATE}}\">\n<meta property=\"article:modified_time\" content=\"{{MODIFIED_DATE}}\">\n\n<p>\n  Published:\n  <time datetime=\"{{PUBLISH_DATE}}\">{{PUBLISH_DATE_DISPLAY}}</time>\n  · Updated:\n  <time datetime=\"{{MODIFIED_DATE}}\">{{MODIFIED_DATE_DISPLAY}}</time>\n</p>",
+        "note": "Use ISO 8601 dates (YYYY-MM-DD). Update on every content change."
+      }
+    },
+    {
+      "id": "sources",
+      "slug": "sources",
+      "category": "trustSources",
+      "weight": 1.5,
+      "when": "Articles and content pages",
+      "name": {
+        "en": "External sources/references",
+        "de": "Externe Quellen/Referenzen",
+        "fr": "Sources/références externes",
+        "es": "Fuentes/referencias externas",
+        "pt": "Fontes/referências externas",
+        "it": "Fonti/riferimenti esterni"
+      },
+      "why": {
+        "en": "Links to studies, statistics or public authorities show where your information comes from. AI systems and search engines can check the statements and rate the page as more credible. Only links in the body text count, not social media profiles, share buttons, phone or e-mail links, or links in the navigation.",
+        "de": "Links auf Studien, Statistiken oder Ämter zeigen, woher Ihre Angaben stammen. KI-Systeme und Suchmaschinen können die Aussagen so prüfen und stufen die Seite als glaubwürdiger ein. Gezählt werden nur Links im Fliesstext, nicht Social-Media-Profile, Teilen-Buttons, Telefon- oder E-Mail-Links und Links in der Navigation.",
+        "fr": "Des liens vers des études, des statistiques ou des administrations montrent d’où viennent vos informations. Les systèmes d’IA et les moteurs de recherche peuvent ainsi vérifier les affirmations et jugent la page plus crédible. Seuls les liens dans le corps du texte comptent, pas les profils de réseaux sociaux, les boutons de partage, les liens téléphone ou e-mail ni les liens de navigation.",
+        "es": "Los enlaces a estudios, estadísticas u organismos públicos muestran de dónde proceden sus datos. Así, los sistemas de IA y los buscadores pueden comprobar las afirmaciones y consideran la página más creíble. Solo cuentan los enlaces en el cuerpo del texto, no los perfiles de redes sociales, los botones de compartir, los enlaces de teléfono o correo ni los enlaces de la navegación.",
+        "pt": "Links para estudos, estatísticas ou organismos públicos mostram de onde vêm as suas informações. Assim, os sistemas de IA e os motores de busca podem verificar as afirmações e consideram a página mais credível. Só contam os links no corpo do texto, não perfis de redes sociais, botões de partilha, links de telefone ou e-mail nem links da navegação.",
+        "it": "I link a studi, statistiche o uffici pubblici mostrano da dove provengono le sue informazioni. Così i sistemi di IA e i motori di ricerca possono verificare le affermazioni e giudicano la pagina più credibile. Contano solo i link nel corpo del testo, non i profili social, i pulsanti di condivisione, i link a telefono o e-mail né i link della navigazione."
+      },
+      "fix": {
+        "en": "For important figures and statements, link the source directly in the body text with a descriptive link text (“2024 electricity statistics of the Federal Office of Energy”). The editorial team can do this in the CMS. A template for a source list is under “Recommendations” → “Show snippet”.",
+        "de": "Verlinken Sie bei wichtigen Zahlen und Aussagen die Quelle direkt im Fliesstext, mit einem sprechenden Linktext («Stromstatistik 2024 des Bundesamts für Energie»). Das kann die Redaktion im CMS selbst tun. Eine Vorlage für eine Quellenliste finden Sie unter «Empfehlungen» → «Snippet anzeigen».",
+        "fr": "Pour les chiffres et affirmations importants, mettez un lien direct vers la source dans le corps du texte, avec un texte de lien parlant (« Statistique de l’électricité 2024 de l’Office fédéral de l’énergie »). La rédaction peut le faire elle-même dans le CMS. Un modèle de liste de sources se trouve sous « Recommandations » → « Afficher le snippet ».",
+        "es": "En las cifras y afirmaciones importantes, enlace la fuente directamente en el cuerpo del texto, con un texto de enlace descriptivo («Estadística de electricidad 2024 de la Oficina Federal de Energía»). La redacción puede hacerlo ella misma en el CMS. Encontrará una plantilla de lista de fuentes en «Recomendaciones» → «Mostrar snippet».",
+        "pt": "Nos números e afirmações importantes, coloque o link para a fonte diretamente no corpo do texto, com um texto de link descritivo (“Estatística de eletricidade 2024 do Serviço Federal de Energia”). A equipa editorial pode fazê-lo no CMS. Encontra um modelo de lista de fontes em “Recomendações” → “Mostrar snippet”.",
+        "it": "Per le cifre e le affermazioni importanti, inserisca il link alla fonte direttamente nel corpo del testo, con un testo del link descrittivo («Statistica dell’elettricità 2024 dell’Ufficio federale dell’energia»). La redazione può farlo da sola nel CMS. Trova un modello di elenco delle fonti in «Raccomandazioni» → «Mostra snippet»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Further-reading list with trusted external sources -->\n<section>\n  <h2>Further reading</h2>\n  <ul>\n    <li>\n      <a href=\"{{TRUSTED_SOURCE_URL_1}}\" rel=\"noopener\" target=\"_blank\">\n        {{TRUSTED_SOURCE_TITLE_1}}\n      </a>\n      — {{ONE_SENTENCE_WHY_THIS_SOURCE_IS_RELEVANT}}\n    </li>\n    <li>\n      <a href=\"{{TRUSTED_SOURCE_URL_2}}\" rel=\"noopener\" target=\"_blank\">\n        {{TRUSTED_SOURCE_TITLE_2}}\n      </a>\n      — {{ONE_SENTENCE_WHY_THIS_SOURCE_IS_RELEVANT}}\n    </li>\n  </ul>\n</section>",
+        "note": "2-4 high-quality external sources is the sweet spot."
+      }
+    },
+    {
+      "id": "publisher",
+      "slug": "publisher",
+      "category": "trustSources",
+      "weight": 2,
+      "when": "Start pages and product pages, instead of author, date and sources",
+      "name": {
+        "en": "Publisher recognizable",
+        "de": "Herausgeber erkennbar",
+        "fr": "Éditeur identifiable",
+        "es": "Editor identificable",
+        "pt": "Editor identificável",
+        "it": "Editore riconoscibile"
+      },
+      "why": {
+        "en": "On a start page or product page, trust does not come from an author or source links but from the question who is behind the site. Search engines and AI systems take this from an Organization block in the structured data (ideally with logo and sameAs links to Wikipedia, LinkedIn or the commercial register) and from imprint, contact and “About us” pages. Checked instead of author, date and sources on start pages and product pages.",
+        "de": "Auf einer Start- oder Produktseite entsteht Vertrauen nicht durch Autor oder Quellenlinks, sondern durch die Frage, wer hinter der Website steht. Suchmaschinen und KI-Systeme lesen das aus einem Organization-Block in den strukturierten Daten (idealerweise mit Logo und sameAs-Links zu Wikipedia, LinkedIn oder dem Handelsregister) und aus Impressum, Kontakt und «Über uns». Geprüft auf Start- und Produktseiten anstelle von Autor, Datum und Quellen.",
+        "fr": "Sur une page d’accueil ou de produit, la confiance ne vient pas d’un auteur ni de liens vers des sources, mais de la question de savoir qui est derrière le site. Moteurs et systèmes d’IA la tirent d’un bloc Organization dans les données structurées (idéalement avec logo et liens sameAs vers Wikipédia, LinkedIn ou le registre du commerce) ainsi que des pages mentions légales, contact et « À propos ». Vérifié sur les pages d’accueil et de produit à la place de l’auteur, de la date et des sources.",
+        "es": "En una página de inicio o de producto, la confianza no viene de un autor ni de enlaces a fuentes, sino de saber quién está detrás del sitio. Buscadores y sistemas de IA lo extraen de un bloque Organization en los datos estructurados (idealmente con logotipo y enlaces sameAs a Wikipedia, LinkedIn o el registro mercantil) y de las páginas de aviso legal, contacto y «Quiénes somos». Se comprueba en páginas de inicio y de producto en lugar de autor, fecha y fuentes.",
+        "pt": "Numa página inicial ou de produto, a confiança não vem de um autor nem de ligações a fontes, mas de saber quem está por trás do site. Motores de busca e sistemas de IA retiram isso de um bloco Organization nos dados estruturados (idealmente com logótipo e ligações sameAs para a Wikipédia, o LinkedIn ou o registo comercial) e das páginas de aviso legal, contacto e «Sobre nós». Verificado em páginas iniciais e de produto em vez de autor, data e fontes.",
+        "it": "Su una home page o una pagina prodotto la fiducia non nasce da un autore o da link a fonti, ma dalla domanda su chi ci sia dietro il sito. Motori di ricerca e sistemi IA lo ricavano da un blocco Organization nei dati strutturati (idealmente con logo e link sameAs a Wikipedia, LinkedIn o al registro di commercio) e dalle pagine note legali, contatti e «Chi siamo». Controllato su home page e pagine prodotto al posto di autore, data e fonti."
+      },
+      "fix": {
+        "en": "The web agency adds an Organization block to the site template: name, url, logo and sameAs with links to the official profiles (LinkedIn, Wikipedia, commercial register). Imprint, contact and “About us” belong in the footer of every page.",
+        "de": "Die Web-Agentur ergänzt im Template der Website einen Organization-Block: name, url, logo und sameAs mit Links zu den offiziellen Profilen (LinkedIn, Wikipedia, Handelsregister). Impressum, Kontakt und «Über uns» gehören in den Fuss jeder Seite.",
+        "fr": "L’agence web ajoute au gabarit du site un bloc Organization : name, url, logo et sameAs avec des liens vers les profils officiels (LinkedIn, Wikipédia, registre du commerce). Mentions légales, contact et « À propos » ont leur place dans le pied de chaque page.",
+        "es": "La agencia web añade a la plantilla del sitio un bloque Organization: name, url, logo y sameAs con enlaces a los perfiles oficiales (LinkedIn, Wikipedia, registro mercantil). Aviso legal, contacto y «Quiénes somos» van en el pie de cada página.",
+        "pt": "A agência web acrescenta ao modelo do site um bloco Organization: name, url, logo e sameAs com ligações para os perfis oficiais (LinkedIn, Wikipédia, registo comercial). Aviso legal, contacto e «Sobre nós» pertencem ao rodapé de cada página.",
+        "it": "L’agenzia web aggiunge al template del sito un blocco Organization: name, url, logo e sameAs con link ai profili ufficiali (LinkedIn, Wikipedia, registro di commercio). Note legali, contatti e «Chi siamo» vanno nel piè di ogni pagina."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "schema",
+      "slug": "schema",
+      "category": "machineReadability",
+      "weight": 2,
+      "when": null,
+      "name": {
+        "en": "Structured data (Schema.org)",
+        "de": "Strukturierte Daten (Schema.org)",
+        "fr": "Données structurées (Schema.org)",
+        "es": "Datos estructurados (Schema.org)",
+        "pt": "Dados estruturados (Schema.org)",
+        "it": "Dati strutturati (Schema.org)"
+      },
+      "why": {
+        "en": "Schema.org is an invisible data block in the page code (usually JSON-LD). It tells search engines and AI systems explicitly what the page is: an article with author and date, an FAQ with questions and answers, a product. Without it, they have to guess from the layout. We expect at least two different types, plus the type that fits the content: Article on articles, FAQPage on pages with at least three FAQ questions.",
+        "de": "Schema.org ist ein unsichtbarer Datenblock im Seitencode (meist JSON-LD). Er sagt Suchmaschinen und KI-Systemen ausdrücklich, was die Seite ist: ein Artikel mit Autor und Datum, eine FAQ mit Fragen und Antworten, ein Produkt. Ohne ihn müssen sie das aus dem Layout erraten. Wir erwarten mindestens zwei verschiedene Typen und dazu den Typ, der zum Inhalt passt: Article bei Artikeln, FAQPage bei Seiten mit mindestens drei FAQ-Fragen.",
+        "fr": "Schema.org est un bloc de données invisible dans le code de la page (le plus souvent en JSON-LD). Il dit explicitement aux moteurs de recherche et aux IA ce qu’est la page : un article avec auteur et date, une FAQ avec questions et réponses, un produit. Sans lui, ils doivent le deviner à partir de la mise en page. Nous attendons au moins deux types différents, plus le type adapté au contenu : Article pour les articles, FAQPage pour les pages avec au moins trois questions de FAQ.",
+        "es": "Schema.org es un bloque de datos invisible en el código de la página (normalmente JSON-LD). Dice de forma explícita a buscadores y sistemas de IA qué es la página: un artículo con autor y fecha, unas FAQ con preguntas y respuestas, un producto. Sin él, tienen que deducirlo del diseño. Esperamos al menos dos tipos distintos y, además, el tipo que corresponde al contenido: Article en artículos, FAQPage en páginas con al menos tres preguntas frecuentes.",
+        "pt": "Schema.org é um bloco de dados invisível no código da página (normalmente JSON-LD). Diz explicitamente aos motores de pesquisa e aos sistemas de IA o que a página é: um artigo com autor e data, umas FAQ com perguntas e respostas, um produto. Sem ele, têm de o adivinhar a partir do layout. Esperamos pelo menos dois tipos diferentes e, além disso, o tipo adequado ao conteúdo: Article em artigos, FAQPage em páginas com pelo menos três perguntas frequentes.",
+        "it": "Schema.org è un blocco di dati invisibile nel codice della pagina (di solito JSON-LD). Dice esplicitamente a motori di ricerca e sistemi di IA che cos’è la pagina: un articolo con autore e data, delle FAQ con domande e risposte, un prodotto. Senza di esso devono indovinarlo dal layout. Ci aspettiamo almeno due tipi diversi e in più il tipo adatto al contenuto: Article sugli articoli, FAQPage sulle pagine con almeno tre domande FAQ."
+      },
+      "fix": {
+        "en": "The web agency adds a JSON-LD block to the page template; on articles of type Article with headline, author and date (copy-paste template in the recommendations). It is set up once and then applies to every page of that kind. The editorial team only needs to keep headline, author and date filled in in the CMS.",
+        "de": "Die Web-Agentur ergänzt im Seiten-Template einen JSON-LD-Block, bei Artikeln vom Typ Article mit Titel, Autor und Datum (Vorlage zum Kopieren in den Empfehlungen). Das wird einmal eingerichtet und gilt dann für alle Seiten dieser Art. Die Redaktion muss nur Titel, Autor und Datum im CMS gepflegt halten.",
+        "fr": "L’agence web ajoute un bloc JSON-LD dans le gabarit de page ; pour les articles, de type Article avec titre, auteur et date (modèle à copier dans les recommandations). Il est configuré une fois et s’applique ensuite à toutes les pages de ce genre. La rédaction doit seulement tenir à jour titre, auteur et date dans le CMS.",
+        "es": "La agencia web añade un bloque JSON-LD a la plantilla de página; en artículos, de tipo Article con titular, autor y fecha (plantilla para copiar en las recomendaciones). Se configura una vez y vale para todas las páginas de ese tipo. El equipo editorial solo debe mantener titular, autor y fecha en el CMS.",
+        "pt": "A agência web acrescenta um bloco JSON-LD ao modelo de página; nos artigos, do tipo Article com título, autor e data (modelo para copiar nas recomendações). É configurado uma vez e passa a valer para todas as páginas desse tipo. A equipa editorial só tem de manter título, autor e data atualizados no CMS.",
+        "it": "L’agenzia web aggiunge un blocco JSON-LD al template della pagina; negli articoli, di tipo Article con titolo, autore e data (modello da copiare nelle raccomandazioni). Si configura una volta e vale poi per tutte le pagine di quel tipo. La redazione deve solo mantenere aggiornati titolo, autore e data nel CMS."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "json-ld",
+        "code": "<!-- Article schema (Schema.org JSON-LD) — paste into <head> -->\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"{{HEADLINE}}\",\n  \"description\": \"{{DESCRIPTION}}\",\n  \"image\": \"{{IMAGE_URL}}\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"{{AUTHOR_NAME}}\",\n    \"url\": \"{{AUTHOR_URL}}\"\n  },\n  \"datePublished\": \"{{PUBLISH_DATE}}\",\n  \"dateModified\": \"{{MODIFIED_DATE}}\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"{{ORG_NAME}}\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"{{LOGO_URL}}\"\n    }\n  },\n  \"mainEntityOfPage\": \"{{PAGE_URL}}\"\n}\n</script>",
+        "note": "Paste into the <head>. Replace all {{PLACEHOLDERS}} with real values."
+      }
+    },
+    {
+      "id": "schema_completeness",
+      "slug": "schema-completeness",
+      "category": "machineReadability",
+      "weight": 1.5,
+      "when": "Pages with structured data",
+      "name": {
+        "en": "Schema completeness (required fields)",
+        "de": "Schema-Vollständigkeit (Pflichtfelder)",
+        "fr": "Complétude du schéma (champs requis)",
+        "es": "Completitud del esquema (campos requeridos)",
+        "pt": "Completude do esquema (campos obrigatórios)",
+        "it": "Completezza schema (campi obbligatori)"
+      },
+      "why": {
+        "en": "A data block only helps when its key fields are filled in. An article without author or datePublished does not tell a machine who wrote it and when, and Google partly ignores incomplete blocks. We check the required fields per type, e.g. headline, author and datePublished for articles, or mainEntity (the questions) for FAQPage.",
+        "de": "Ein Datenblock nützt nur, wenn die wichtigsten Felder ausgefüllt sind. Ein Artikel ohne author oder datePublished sagt einer Maschine nicht, wer ihn wann geschrieben hat, und Google wertet unvollständige Blöcke teilweise gar nicht aus. Wir prüfen pro Typ die Pflichtfelder, z.B. headline, author und datePublished bei Artikeln oder mainEntity (die Fragen) bei FAQPage.",
+        "fr": "Un bloc de données n’est utile que si ses champs principaux sont remplis. Un article sans author ni datePublished ne dit pas à une machine qui l’a écrit ni quand, et Google ignore en partie les blocs incomplets. Nous vérifions les champs obligatoires par type, p. ex. headline, author et datePublished pour les articles, ou mainEntity (les questions) pour FAQPage.",
+        "es": "Un bloque de datos solo sirve si sus campos principales están rellenados. Un artículo sin author ni datePublished no dice a una máquina quién lo escribió ni cuándo, y Google ignora en parte los bloques incompletos. Comprobamos los campos obligatorios de cada tipo, p. ej. headline, author y datePublished en artículos, o mainEntity (las preguntas) en FAQPage.",
+        "pt": "Um bloco de dados só ajuda se os campos principais estiverem preenchidos. Um artigo sem author nem datePublished não diz a uma máquina quem o escreveu nem quando, e o Google ignora em parte blocos incompletos. Verificamos os campos obrigatórios por tipo, p. ex. headline, author e datePublished em artigos, ou mainEntity (as perguntas) em FAQPage.",
+        "it": "Un blocco di dati serve solo se i campi principali sono compilati. Un articolo senza author né datePublished non dice a una macchina chi l’ha scritto e quando, e Google ignora in parte i blocchi incompleti. Controlliamo i campi obbligatori per tipo, ad es. headline, author e datePublished per gli articoli, oppure mainEntity (le domande) per FAQPage."
+      },
+      "fix": {
+        "en": "The web agency connects the missing fields in the template to the matching CMS fields (e.g. author to the author field, datePublished to the publication date). If the CMS field itself is empty, the editorial team fills it in.",
+        "de": "Die Web-Agentur verknüpft die fehlenden Felder im Template mit den passenden CMS-Feldern (z.B. author mit dem Autorenfeld, datePublished mit dem Veröffentlichungsdatum). Ist das CMS-Feld selbst leer, füllt die Redaktion es aus.",
+        "fr": "L’agence web relie dans le gabarit les champs manquants aux champs correspondants du CMS (p. ex. author au champ auteur, datePublished à la date de publication). Si le champ du CMS est lui-même vide, la rédaction le remplit.",
+        "es": "La agencia web conecta en la plantilla los campos que faltan con los campos correspondientes del CMS (p. ej. author con el campo de autor, datePublished con la fecha de publicación). Si el propio campo del CMS está vacío, el equipo editorial lo rellena.",
+        "pt": "A agência web liga no modelo os campos em falta aos campos correspondentes do CMS (p. ex. author ao campo de autor, datePublished à data de publicação). Se o próprio campo do CMS estiver vazio, a equipa editorial preenche-o.",
+        "it": "L’agenzia web collega nel template i campi mancanti ai campi corrispondenti del CMS (ad es. author al campo autore, datePublished alla data di pubblicazione). Se il campo del CMS è vuoto, lo compila la redazione."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "entities",
+      "slug": "entities",
+      "category": "machineReadability",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Clear entities recognized",
+        "de": "Klare Entitäten erkannt",
+        "fr": "Entités clairement reconnues",
+        "es": "Entidades claramente reconocidas",
+        "pt": "Entidades claramente reconhecidas",
+        "it": "Entità chiaramente riconosciute"
+      },
+      "why": {
+        "en": "AI systems map content to known “entities”: clearly identified organisations, people and topics. When the structured data says who publishes the page, who wrote it and what it is about, and backs this up with a logo or profile links (e.g. Wikipedia, LinkedIn), a system can attribute the statements to the right source. We count six signals: publisher, publisher verifiable, author, author verifiable, linked blocks and topic.",
+        "de": "KI-Systeme ordnen Inhalte bekannten «Entitäten» zu, also eindeutig bestimmten Organisationen, Personen und Themen. Sagen die strukturierten Daten, wer die Seite herausgibt, wer sie geschrieben hat und worum es geht, und belegen sie das mit Logo oder Profil-Links (z.B. Wikipedia, LinkedIn), kann ein System die Aussagen der richtigen Quelle zuschreiben. Wir zählen sechs Signale: Herausgeber, Herausgeber belegt, Autor, Autor belegt, verknüpfte Blöcke und Thema.",
+        "fr": "Les IA rattachent les contenus à des « entités » connues : des organisations, personnes et sujets clairement identifiés. Si les données structurées disent qui publie la page, qui l’a écrite et de quoi elle parle, et l’étayent par un logo ou des liens de profil (p. ex. Wikipédia, LinkedIn), un système peut attribuer les propos à la bonne source. Nous comptons six signaux : éditeur, éditeur vérifiable, auteur, auteur vérifiable, blocs reliés et sujet.",
+        "es": "Los sistemas de IA asignan los contenidos a «entidades» conocidas: organizaciones, personas y temas claramente identificados. Si los datos estructurados dicen quién publica la página, quién la escribió y de qué trata, y lo respaldan con logotipo o enlaces a perfiles (p. ej. Wikipedia, LinkedIn), un sistema puede atribuir las afirmaciones a la fuente correcta. Contamos seis señales: editor, editor verificable, autor, autor verificable, bloques vinculados y tema.",
+        "pt": "Os sistemas de IA associam conteúdos a «entidades» conhecidas: organizações, pessoas e temas claramente identificados. Se os dados estruturados disserem quem publica a página, quem a escreveu e de que trata, e o comprovarem com logótipo ou links de perfil (p. ex. Wikipédia, LinkedIn), um sistema consegue atribuir as afirmações à fonte certa. Contamos seis sinais: editor, editor verificável, autor, autor verificável, blocos ligados e tema.",
+        "it": "I sistemi di IA collegano i contenuti a «entità» note: organizzazioni, persone e argomenti identificati con chiarezza. Se i dati strutturati dicono chi pubblica la pagina, chi l’ha scritta e di cosa parla, e lo confermano con logo o link a profili (ad es. Wikipedia, LinkedIn), un sistema può attribuire le affermazioni alla fonte giusta. Contiamo sei segnali: editore, editore verificabile, autore, autore verificabile, blocchi collegati e argomento."
+      },
+      "fix": {
+        "en": "The web agency adds the details listed above as missing to the template, e.g. the publisher with logo and sameAs links to official profiles, the author with a link to their profile page, @id links between the blocks and the topic via about (template in the recommendations). The editorial team can supply the profile links and topics.",
+        "de": "Die Web-Agentur ergänzt im Template die oben als fehlend genannten Angaben, z.B. den Herausgeber mit Logo und sameAs-Links zu offiziellen Profilen, den Autor mit Link auf seine Profilseite, Verweise zwischen den Blöcken über @id und das Thema über about (Vorlage in den Empfehlungen). Die Profil-Links und Themen kann die Redaktion liefern.",
+        "fr": "L’agence web ajoute dans le gabarit les indications signalées plus haut comme manquantes, p. ex. l’éditeur avec logo et liens sameAs vers les profils officiels, l’auteur avec un lien vers sa page de profil, les références @id entre les blocs et le sujet via about (modèle dans les recommandations). La rédaction peut fournir les liens de profil et les sujets.",
+        "es": "La agencia web añade a la plantilla los datos señalados arriba como ausentes, p. ej. el editor con logotipo y enlaces sameAs a perfiles oficiales, el autor con enlace a su página de perfil, referencias @id entre los bloques y el tema mediante about (plantilla en las recomendaciones). El equipo editorial puede aportar los enlaces de perfil y los temas.",
+        "pt": "A agência web acrescenta ao modelo os dados indicados acima como em falta, p. ex. o editor com logótipo e links sameAs para perfis oficiais, o autor com link para a sua página de perfil, referências @id entre os blocos e o tema através de about (modelo nas recomendações). A equipa editorial pode fornecer os links de perfil e os temas.",
+        "it": "L’agenzia web aggiunge al template le indicazioni segnalate sopra come mancanti, ad es. l’editore con logo e link sameAs ai profili ufficiali, l’autore con link alla sua pagina profilo, i riferimenti @id tra i blocchi e l’argomento tramite about (modello nelle raccomandazioni). La redazione può fornire i link ai profili e gli argomenti."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "json-ld",
+        "code": "<!-- Organization entity with sameAs links to known sources -->\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"{{ORG_NAME}}\",\n  \"url\": \"{{ORG_URL}}\",\n  \"logo\": \"{{LOGO_URL}}\",\n  \"sameAs\": [\n    \"{{WIKIPEDIA_URL}}\",\n    \"{{LINKEDIN_URL}}\",\n    \"{{TWITTER_URL}}\"\n  ]\n}\n</script>",
+        "note": "Helps AI link your content to known entities via sameAs URLs."
+      }
+    },
+    {
+      "id": "semanticHtml",
+      "slug": "semantic-html",
+      "category": "machineReadability",
+      "weight": 1,
+      "when": null,
+      "name": {
+        "en": "Semantic HTML",
+        "de": "Semantisches HTML",
+        "fr": "HTML sémantique",
+        "es": "HTML semántico",
+        "pt": "HTML semântico",
+        "it": "HTML semantico"
+      },
+      "why": {
+        "en": "Semantic HTML elements are invisible labels in the page code: they say where the main content is and what is menu, header or footer. Crawlers and AI systems use them to separate the actual text from everything else. Without them, menu items or cookie notices end up in the captured content more easily.",
+        "de": "Semantische HTML-Elemente sind unsichtbare Etiketten im Seitencode: Sie sagen, wo der Hauptinhalt steht und was Menü, Kopf- oder Fusszeile ist. Crawler und KI-Systeme trennen damit den eigentlichen Text vom Rest. Fehlen sie, landen Menüpunkte oder Cookie-Hinweise leichter im erfassten Inhalt.",
+        "fr": "Les éléments HTML sémantiques sont des étiquettes invisibles dans le code de la page : ils indiquent où se trouve le contenu principal et ce qui relève du menu, de l’en-tête ou du pied de page. Les robots et les IA s’en servent pour séparer le texte proprement dit du reste. Sans eux, des éléments de menu ou des bandeaux cookies se retrouvent plus facilement dans le contenu capté.",
+        "es": "Los elementos HTML semánticos son etiquetas invisibles en el código de la página: indican dónde está el contenido principal y qué es menú, cabecera o pie de página. Los rastreadores y sistemas de IA los usan para separar el texto propiamente dicho del resto. Sin ellos, elementos del menú o avisos de cookies acaban con más facilidad en el contenido capturado.",
+        "pt": "Os elementos HTML semânticos são etiquetas invisíveis no código da página: indicam onde está o conteúdo principal e o que é menu, cabeçalho ou rodapé. Os crawlers e sistemas de IA usam-nos para separar o texto propriamente dito do resto. Sem eles, itens do menu ou avisos de cookies acabam mais facilmente no conteúdo recolhido.",
+        "it": "Gli elementi HTML semantici sono etichette invisibili nel codice della pagina: indicano dove si trova il contenuto principale e cosa sono menu, intestazione o piè di pagina. Crawler e sistemi di IA li usano per separare il testo vero e proprio dal resto. Senza di essi, voci di menu o avvisi sui cookie finiscono più facilmente nel contenuto acquisito."
+      },
+      "fix": {
+        "en": "The web agency uses the missing elements listed above in the template instead of generic <div> containers, e.g. <main> around the main content, <article> around the article (template in the recommendations). The look of the page does not change.",
+        "de": "Die Web-Agentur setzt im Template die oben als fehlend genannten Elemente anstelle allgemeiner <div>-Container ein, z.B. <main> um den Hauptinhalt, <article> um den Beitrag (Vorlage in den Empfehlungen). Das Aussehen der Seite ändert sich dabei nicht.",
+        "fr": "L’agence web utilise dans le gabarit les éléments manquants cités plus haut à la place de conteneurs <div> génériques, p. ex. <main> autour du contenu principal, <article> autour de l’article (modèle dans les recommandations). L’apparence de la page ne change pas.",
+        "es": "La agencia web usa en la plantilla los elementos que faltan, indicados arriba, en lugar de contenedores <div> genéricos, p. ej. <main> alrededor del contenido principal, <article> alrededor del artículo (plantilla en las recomendaciones). El aspecto de la página no cambia.",
+        "pt": "A agência web usa no modelo os elementos em falta indicados acima em vez de contentores <div> genéricos, p. ex. <main> à volta do conteúdo principal, <article> à volta do artigo (modelo nas recomendações). O aspeto da página não muda.",
+        "it": "L’agenzia web usa nel template gli elementi mancanti indicati sopra al posto di contenitori <div> generici, ad es. <main> attorno al contenuto principale, <article> attorno all’articolo (modello nelle raccomandazioni). L’aspetto della pagina non cambia."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Semantic HTML5 layout — gives meaning to structure -->\n<body>\n  <header>\n    <nav><!-- {{SITE_NAVIGATION}} --></nav>\n  </header>\n\n  <main>\n    <article>\n      <header>\n        <h1>{{HEADLINE}}</h1>\n        <p>{{LEAD_PARAGRAPH}}</p>\n      </header>\n\n      <section>\n        <h2>{{SECTION_HEADING}}</h2>\n        <p>{{SECTION_CONTENT}}</p>\n      </section>\n\n      <aside>\n        <!-- {{RELATED_LINKS_OR_PULL_QUOTES}} -->\n      </aside>\n    </article>\n  </main>\n\n  <footer>\n    <!-- {{SITE_FOOTER}} -->\n  </footer>\n</body>",
+        "note": "Wrap content in <main>, <article>, <section>. Avoid generic <div>s."
+      }
+    },
+    {
+      "id": "internalLinks",
+      "slug": "internal-links",
+      "category": "machineReadability",
+      "weight": 1,
+      "when": null,
+      "name": {
+        "en": "Internal linking",
+        "de": "Interne Verlinkung",
+        "fr": "Maillage interne",
+        "es": "Enlazado interno",
+        "pt": "Ligação interna",
+        "it": "Link interni"
+      },
+      "why": {
+        "en": "Internal links in the text show crawlers and AI agents which of your pages belong to the topic and lead them to further content. The link text says what is behind the link: “grid surcharge explained” helps, “more” or “here” does not.",
+        "de": "Interne Links im Text zeigen Crawlern und KI-Agenten, welche Ihrer Seiten zum Thema gehören, und führen sie zu weiteren Inhalten. Der Linktext sagt, was hinter dem Link steht: «Netzzuschlag erklärt» hilft, «mehr» oder «hier» nicht.",
+        "fr": "Les liens internes dans le texte montrent aux robots et aux agents IA quelles pages de votre site relèvent du sujet et les mènent vers d’autres contenus. Le texte du lien dit ce qui se trouve derrière : « le supplément réseau expliqué » aide, « plus » ou « ici » non.",
+        "es": "Los enlaces internos en el texto muestran a rastreadores y agentes de IA qué páginas de su sitio pertenecen al tema y los llevan a más contenidos. El texto del enlace dice qué hay detrás: «el recargo de red explicado» ayuda, «más» o «aquí» no.",
+        "pt": "Os links internos no texto mostram aos crawlers e agentes de IA que páginas do seu site pertencem ao tema e levam-nos a mais conteúdos. O texto do link diz o que está por trás: «a sobretaxa de rede explicada» ajuda, «mais» ou «aqui» não.",
+        "it": "I link interni nel testo mostrano a crawler e agenti di IA quali pagine del vostro sito appartengono all’argomento e li portano ad altri contenuti. Il testo del link dice cosa c’è dietro: «il supplemento di rete spiegato» aiuta, «di più» o «qui» no."
+      },
+      "fix": {
+        "en": "The editorial team adds links in the text to related articles and topic pages on your own website, with link text that describes the target. This is done directly in the CMS editor.",
+        "de": "Die Redaktion setzt im Text Links auf verwandte Artikel und Themenseiten der eigenen Website, mit einem Linktext, der das Ziel beschreibt. Das geht direkt im CMS-Editor.",
+        "fr": "La rédaction ajoute dans le texte des liens vers des articles et pages thématiques apparentés de votre propre site, avec un texte de lien qui décrit la cible. Cela se fait directement dans l’éditeur du CMS.",
+        "es": "El equipo editorial añade en el texto enlaces a artículos y páginas temáticas relacionados de su propio sitio, con un texto de enlace que describa el destino. Se hace directamente en el editor del CMS.",
+        "pt": "A equipa editorial acrescenta no texto links para artigos e páginas temáticas relacionados do próprio site, com um texto de link que descreva o destino. Faz-se diretamente no editor do CMS.",
+        "it": "La redazione inserisce nel testo link ad articoli e pagine tematiche correlati del proprio sito, con un testo del link che descrive la destinazione. Si fa direttamente nell’editor del CMS."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Contextual internal link with a descriptive anchor -->\n<p>\n  Read more in our\n  <a href=\"/guides/geo-basics\">guide to GEO basics</a>.\n</p>",
+        "note": "Link related pages from within the content; the anchor text should describe the target."
+      }
+    },
+    {
+      "id": "llmsTxt",
+      "slug": "llms-txt",
+      "category": "machineReadability",
+      "weight": 0.5,
+      "when": null,
+      "name": {
+        "en": "llms.txt file",
+        "de": "llms.txt-Datei",
+        "fr": "Fichier llms.txt",
+        "es": "Archivo llms.txt",
+        "pt": "Arquivo llms.txt",
+        "it": "File llms.txt"
+      },
+      "why": {
+        "en": "llms.txt is a small text file in the root of the website (e.g. example.com/llms.txt). It describes the website in a few sentences and lists the most important pages, so language models get an overview quickly. The format is a proposal from 2024, not a standard. To be honest: whether the large AI providers use the file today is not proven. The effort is small; the benefit is still open.",
+        "de": "llms.txt ist eine kleine Textdatei im Hauptverzeichnis der Website (z.B. beispiel.ch/llms.txt). Sie beschreibt die Website in wenigen Sätzen und listet die wichtigsten Seiten auf, damit Sprachmodelle schnell einen Überblick bekommen. Das Format ist ein Vorschlag aus dem Jahr 2024 und kein Standard. Ehrlich gesagt: Ob die grossen KI-Anbieter die Datei heute auswerten, ist nicht belegt. Der Aufwand ist klein, der Nutzen noch offen.",
+        "fr": "llms.txt est un petit fichier texte à la racine du site (p. ex. exemple.fr/llms.txt). Il décrit le site en quelques phrases et liste les pages les plus importantes, pour que les modèles de langage aient rapidement une vue d’ensemble. Le format est une proposition de 2024, pas une norme. Pour être honnête : il n’est pas prouvé que les grands fournisseurs d’IA exploitent ce fichier aujourd’hui. L’effort est faible, le bénéfice reste incertain.",
+        "es": "llms.txt es un pequeño archivo de texto en el directorio raíz del sitio (p. ej. ejemplo.es/llms.txt). Describe el sitio en pocas frases y enumera las páginas más importantes, para que los modelos de lenguaje obtengan rápido una visión general. El formato es una propuesta de 2024, no un estándar. Siendo honestos: no está demostrado que los grandes proveedores de IA usen hoy este archivo. El esfuerzo es pequeño; el beneficio, todavía incierto.",
+        "pt": "llms.txt é um pequeno ficheiro de texto na raiz do site (p. ex. exemplo.pt/llms.txt). Descreve o site em poucas frases e lista as páginas mais importantes, para que os modelos de linguagem tenham rapidamente uma visão geral. O formato é uma proposta de 2024, não uma norma. Sendo honestos: não está provado que os grandes fornecedores de IA usem hoje este ficheiro. O esforço é pequeno; o benefício continua incerto.",
+        "it": "llms.txt è un piccolo file di testo nella cartella principale del sito (ad es. esempio.it/llms.txt). Descrive il sito in poche frasi ed elenca le pagine più importanti, così i modelli linguistici ottengono rapidamente una panoramica. Il formato è una proposta del 2024, non uno standard. Ad essere onesti: non è dimostrato che i grandi fornitori di IA usino oggi questo file. Lo sforzo è piccolo, il beneficio ancora incerto."
+      },
+      "fix": {
+        "en": "The editorial team writes the content: one sentence about the organisation and a list of the most important pages with a short description each (template in the recommendations). The web agency then places the file in the root of the website.",
+        "de": "Die Redaktion schreibt den Inhalt: einen Satz zur Organisation und eine Liste der wichtigsten Seiten mit je einer kurzen Beschreibung (Vorlage in den Empfehlungen). Die Web-Agentur legt die Datei dann im Hauptverzeichnis der Website ab.",
+        "fr": "La rédaction rédige le contenu : une phrase sur l’organisation et une liste des pages les plus importantes avec une courte description chacune (modèle dans les recommandations). L’agence web place ensuite le fichier à la racine du site.",
+        "es": "El equipo editorial redacta el contenido: una frase sobre la organización y una lista de las páginas más importantes con una breve descripción cada una (plantilla en las recomendaciones). Después, la agencia web coloca el archivo en el directorio raíz del sitio.",
+        "pt": "A equipa editorial escreve o conteúdo: uma frase sobre a organização e uma lista das páginas mais importantes, cada uma com uma descrição curta (modelo nas recomendações). Depois, a agência web coloca o ficheiro na raiz do site.",
+        "it": "La redazione scrive il contenuto: una frase sull’organizzazione e un elenco delle pagine più importanti, ciascuna con una breve descrizione (modello nelle raccomandazioni). L’agenzia web colloca poi il file nella cartella principale del sito."
+      },
+      "fixCases": {
+        "en": [
+          {
+            "case": "fullOnly",
+            "text": "Only the long version llms-full.txt exists. The web agency adds the short overview file llms.txt to the root, pointing to the most important pages and to llms-full.txt (template in the recommendations)."
+          }
+        ],
+        "de": [
+          {
+            "case": "fullOnly",
+            "text": "Es gibt nur die Langfassung llms-full.txt. Die Web-Agentur ergänzt im Hauptverzeichnis die kurze Übersichtsdatei llms.txt, die auf die wichtigsten Seiten und auf llms-full.txt verweist (Vorlage in den Empfehlungen)."
+          }
+        ],
+        "fr": [
+          {
+            "case": "fullOnly",
+            "text": "Seule la version longue llms-full.txt existe. L’agence web ajoute à la racine le court fichier de synthèse llms.txt, qui renvoie aux pages les plus importantes et à llms-full.txt (modèle dans les recommandations)."
+          }
+        ],
+        "es": [
+          {
+            "case": "fullOnly",
+            "text": "Solo existe la versión larga llms-full.txt. La agencia web añade en el directorio raíz el breve archivo de resumen llms.txt, que remite a las páginas más importantes y a llms-full.txt (plantilla en las recomendaciones)."
+          }
+        ],
+        "pt": [
+          {
+            "case": "fullOnly",
+            "text": "Só existe a versão longa llms-full.txt. A agência web acrescenta na raiz o ficheiro curto de resumo llms.txt, que remete para as páginas mais importantes e para llms-full.txt (modelo nas recomendações)."
+          }
+        ],
+        "it": [
+          {
+            "case": "fullOnly",
+            "text": "Esiste solo la versione lunga llms-full.txt. L’agenzia web aggiunge nella cartella principale il breve file di sintesi llms.txt, che rimanda alle pagine più importanti e a llms-full.txt (modello nelle raccomandazioni)."
+          }
+        ]
+      },
+      "snippet": {
+        "language": "txt",
+        "code": "# {{SITE_NAME}}\n\n> {{SITE_DESCRIPTION_ONE_LINER}}\n\n## Key pages\n\n- [{{PAGE_TITLE_1}}]({{PAGE_URL_1}}): {{PAGE_SUMMARY_1}}\n- [{{PAGE_TITLE_2}}]({{PAGE_URL_2}}): {{PAGE_SUMMARY_2}}\n- [{{PAGE_TITLE_3}}]({{PAGE_URL_3}}): {{PAGE_SUMMARY_3}}\n\n## About\n\n{{ABOUT_PARAGRAPH}}\n\n## Contact\n\n- Email: {{CONTACT_EMAIL}}\n- Web: {{CONTACT_URL}}\n\n## Optional\n\n- [Blog]({{BLOG_URL}})\n- [Sitemap]({{SITEMAP_URL}})",
+        "note": "Save as `llms.txt` at your domain root (https://example.com/llms.txt)."
+      }
+    },
+    {
+      "id": "robotsTxt",
+      "slug": "robots-txt",
+      "category": "machineReadability",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "AI crawler access (robots.txt)",
+        "de": "AI-Crawler-Zugriff (robots.txt)",
+        "fr": "Accès crawlers IA (robots.txt)",
+        "es": "Acceso de crawlers IA (robots.txt)",
+        "pt": "Acesso de crawlers IA (robots.txt)",
+        "it": "Accesso crawler IA (robots.txt)"
+      },
+      "why": {
+        "en": "robots.txt is a text file in the root of the website that tells crawlers what they may read. AI providers run different crawlers: training crawlers (e.g. GPTBot, ClaudeBot, CCBot) collect text for future models, while search crawlers (OAI-SearchBot, Claude-SearchBot, PerplexityBot) and on-request fetchers (ChatGPT-User, Claude-User) fetch pages for current answers. Blocking search or on-request bots removes the site from AI answers; blocking only training crawlers does not. The check weighs search crawlers three times and on-request fetchers twice as much as training crawlers. Blocking only training crawlers costs a few points but still passes. Googlebot and Bingbot are checked too: Google’s AI answers and Copilot draw on their search index, so they weigh like search crawlers. A Content-Signal line (contentsignals.org) can also ask AI systems not to use the page for answers (ai-input=no); that costs part of the score. ai-train=no costs nothing.",
+        "de": "Die robots.txt ist eine Textdatei im Hauptverzeichnis der Website, die Crawlern sagt, was sie lesen dürfen. KI-Anbieter betreiben verschiedene Crawler: Trainings-Crawler (z.B. GPTBot, ClaudeBot, CCBot) sammeln Texte für künftige Modelle, Such-Crawler (OAI-SearchBot, Claude-SearchBot, PerplexityBot) und Abruf-Bots (ChatGPT-User, Claude-User) holen Seiten für aktuelle Antworten. Wer Such- oder Abruf-Bots sperrt, verschwindet aus den KI-Antworten; wer nur Trainings-Crawler sperrt, nicht. Die Prüfung gewichtet Such-Crawler dreifach und Abruf-Bots doppelt so stark wie Trainings-Crawler. Wer nur Trainings-Crawler sperrt, verliert einige Punkte, besteht die Prüfung aber. Geprüft werden auch Googlebot und Bingbot: Die KI-Antworten von Google und Copilot greifen auf deren Suchindex zurück, deshalb zählen sie wie Such-Crawler. Eine Content-Signal-Zeile (contentsignals.org) kann KI-Systeme zudem bitten, die Seite nicht für Antworten zu verwenden (ai-input=no); das kostet einen Teil der Punkte. ai-train=no kostet nichts.",
+        "fr": "Le robots.txt est un fichier texte à la racine du site qui indique aux robots ce qu’ils peuvent lire. Les fournisseurs d’IA utilisent différents robots : les robots d’entraînement (p. ex. GPTBot, ClaudeBot, CCBot) collectent des textes pour les futurs modèles, tandis que les robots de recherche (OAI-SearchBot, Claude-SearchBot, PerplexityBot) et les robots à la demande (ChatGPT-User, Claude-User) récupèrent des pages pour des réponses actuelles. Bloquer les robots de recherche ou à la demande retire le site des réponses des IA ; bloquer seulement les robots d’entraînement, non. Le contrôle pondère les robots de recherche trois fois et les robots à la demande deux fois plus que les robots d’entraînement. Bloquer seulement les robots d’entraînement coûte quelques points, mais le contrôle reste réussi. Googlebot et Bingbot sont aussi vérifiés : les réponses d’IA de Google et Copilot s’appuient sur leur index de recherche, ils pèsent donc comme des robots de recherche. Une ligne Content-Signal (contentsignals.org) peut aussi demander aux systèmes d’IA de ne pas utiliser la page pour leurs réponses (ai-input=no) ; cela coûte une partie du score. ai-train=no ne coûte rien.",
+        "es": "El robots.txt es un archivo de texto en el directorio raíz del sitio que indica a los rastreadores qué pueden leer. Los proveedores de IA usan distintos rastreadores: los de entrenamiento (p. ej. GPTBot, ClaudeBot, CCBot) recopilan textos para futuros modelos, mientras que los de búsqueda (OAI-SearchBot, Claude-SearchBot, PerplexityBot) y los de recuperación a petición (ChatGPT-User, Claude-User) obtienen páginas para respuestas actuales. Bloquear los bots de búsqueda o a petición saca el sitio de las respuestas de IA; bloquear solo los de entrenamiento, no. La comprobación pondera los rastreadores de búsqueda el triple y los bots bajo demanda el doble que los rastreadores de entrenamiento. Bloquear solo los de entrenamiento cuesta algunos puntos, pero la comprobación se supera. También se comprueban Googlebot y Bingbot: las respuestas de IA de Google y Copilot se basan en su índice de búsqueda, por eso pesan como rastreadores de búsqueda. Una línea Content-Signal (contentsignals.org) también puede pedir a los sistemas de IA que no usen la página para respuestas (ai-input=no); eso cuesta parte de la puntuación. ai-train=no no cuesta nada.",
+        "pt": "O robots.txt é um ficheiro de texto na raiz do site que diz aos crawlers o que podem ler. Os fornecedores de IA usam crawlers diferentes: os de treino (p. ex. GPTBot, ClaudeBot, CCBot) recolhem textos para futuros modelos, enquanto os de pesquisa (OAI-SearchBot, Claude-SearchBot, PerplexityBot) e os de obtenção a pedido (ChatGPT-User, Claude-User) obtêm páginas para respostas atuais. Bloquear bots de pesquisa ou a pedido retira o site das respostas de IA; bloquear só os de treino, não. A verificação pondera os crawlers de pesquisa três vezes e os bots a pedido duas vezes mais do que os crawlers de treino. Bloquear apenas os de treino custa alguns pontos, mas a verificação é aprovada. Também são verificados o Googlebot e o Bingbot: as respostas de IA do Google e o Copilot baseiam-se no seu índice de pesquisa, por isso contam como crawlers de pesquisa. Uma linha Content-Signal (contentsignals.org) pode também pedir aos sistemas de IA que não usem a página para respostas (ai-input=no); isso custa parte da pontuação. ai-train=no não custa nada.",
+        "it": "Il robots.txt è un file di testo nella cartella principale del sito che dice ai crawler cosa possono leggere. I fornitori di IA usano crawler diversi: quelli di addestramento (ad es. GPTBot, ClaudeBot, CCBot) raccolgono testi per i modelli futuri, mentre quelli di ricerca (OAI-SearchBot, Claude-SearchBot, PerplexityBot) e quelli su richiesta (ChatGPT-User, Claude-User) recuperano pagine per risposte attuali. Bloccare i bot di ricerca o su richiesta toglie il sito dalle risposte dell’IA; bloccare solo quelli di addestramento no. Il controllo pesa i crawler di ricerca tre volte e i bot su richiesta due volte più dei crawler di addestramento. Bloccare solo quelli di addestramento costa qualche punto, ma il controllo è superato. Vengono controllati anche Googlebot e Bingbot: le risposte IA di Google e Copilot attingono al loro indice di ricerca, quindi pesano come crawler di ricerca. Una riga Content-Signal (contentsignals.org) può anche chiedere ai sistemi IA di non usare la pagina per le risposte (ai-input=no); questo costa parte del punteggio. ai-train=no non costa nulla."
+      },
+      "fix": {
+        "en": "Whoever maintains robots.txt (usually the web agency) removes the Disallow rules for the listed search and on-request bots (template in the recommendations). If you do not want AI training, you can keep the training crawlers blocked and only allow the search bots. Also check whether a firewall or CDN (e.g. Cloudflare) blocks the bots as well.",
+        "de": "Wer die robots.txt betreut (meist die Web-Agentur), entfernt die Disallow-Regeln für die genannten Such- und Abruf-Bots (Vorlage in den Empfehlungen). Wenn Sie kein KI-Training möchten, können Sie die Trainings-Crawler gesperrt lassen und nur die Such-Bots freigeben. Prüfen Sie auch, ob eine Firewall oder ein CDN (z.B. Cloudflare) die Bots zusätzlich sperrt.",
+        "fr": "La personne qui gère le robots.txt (le plus souvent l’agence web) supprime les règles Disallow pour les robots de recherche et à la demande cités (modèle dans les recommandations). Si vous ne voulez pas d’entraînement IA, vous pouvez laisser les robots d’entraînement bloqués et n’autoriser que les robots de recherche. Vérifiez aussi qu’un pare-feu ou un CDN (p. ex. Cloudflare) ne bloque pas les robots en plus.",
+        "es": "Quien mantiene el robots.txt (normalmente la agencia web) elimina las reglas Disallow para los bots de búsqueda y a petición indicados (plantilla en las recomendaciones). Si no desea el entrenamiento de IA, puede mantener bloqueados los rastreadores de entrenamiento y permitir solo los de búsqueda. Compruebe también si un cortafuegos o una CDN (p. ej. Cloudflare) bloquea además los bots.",
+        "pt": "Quem mantém o robots.txt (normalmente a agência web) remove as regras Disallow para os bots de pesquisa e a pedido indicados (modelo nas recomendações). Se não quiser treino de IA, pode manter os crawlers de treino bloqueados e permitir apenas os de pesquisa. Verifique também se uma firewall ou CDN (p. ex. Cloudflare) bloqueia adicionalmente os bots.",
+        "it": "Chi gestisce il robots.txt (di solito l’agenzia web) rimuove le regole Disallow per i bot di ricerca e su richiesta indicati (modello nelle raccomandazioni). Se non volete l’addestramento dell’IA, potete lasciare bloccati i crawler di addestramento e consentire solo quelli di ricerca. Verificate anche che un firewall o una CDN (ad es. Cloudflare) non blocchi i bot in aggiunta."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "robots",
+        "code": "# Allow major AI crawlers explicitly\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: Claude-User\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Perplexity-User\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\nUser-agent: meta-externalagent\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\n# Add a Sitemap reference at the end\nSitemap: {{SITEMAP_URL}}",
+        "note": "Add to `/robots.txt`. Unblocking AI bots is required for citations."
+      }
+    },
+    {
+      "id": "crawlerView",
+      "slug": "crawler-view",
+      "category": "machineReadability",
+      "weight": 2,
+      "when": "Live analysis in the extension, which compares the rendered page with the HTML a crawler gets",
+      "name": {
+        "en": "Content without JavaScript",
+        "de": "Inhalt ohne JavaScript",
+        "fr": "Contenu sans JavaScript",
+        "es": "Contenido sin JavaScript",
+        "pt": "Conteúdo sem JavaScript",
+        "it": "Contenuto senza JavaScript"
+      },
+      "why": {
+        "en": "Many AI crawlers (e.g. GPTBot, ClaudeBot, PerplexityBot) do not run JavaScript. They only read the HTML the server delivers. Anything loaded later by JavaScript in the browser is invisible to them, so they can neither cite nor summarise it. That is why we compare the finished page in the browser with the HTML a crawler receives.",
+        "de": "Viele KI-Crawler (z.B. GPTBot, ClaudeBot, PerplexityBot) führen kein JavaScript aus. Sie lesen nur das HTML, das der Server ausliefert. Was erst im Browser per JavaScript nachgeladen wird, sehen sie nicht und können es weder zitieren noch zusammenfassen. Darum vergleichen wir die fertige Seite im Browser mit dem HTML, das ein Crawler erhält.",
+        "fr": "Beaucoup de robots d’IA (p. ex. GPTBot, ClaudeBot, PerplexityBot) n’exécutent pas JavaScript. Ils ne lisent que le HTML livré par le serveur. Ce qui est chargé ensuite par JavaScript dans le navigateur leur reste invisible : ils ne peuvent ni le citer ni le résumer. C’est pourquoi nous comparons la page finale dans le navigateur avec le HTML que reçoit un robot.",
+        "es": "Muchos rastreadores de IA (p. ej. GPTBot, ClaudeBot, PerplexityBot) no ejecutan JavaScript. Solo leen el HTML que entrega el servidor. Lo que se carga después con JavaScript en el navegador les resulta invisible, así que no pueden citarlo ni resumirlo. Por eso comparamos la página terminada en el navegador con el HTML que recibe un rastreador.",
+        "pt": "Muitos crawlers de IA (p. ex. GPTBot, ClaudeBot, PerplexityBot) não executam JavaScript. Só leem o HTML que o servidor entrega. O que é carregado depois por JavaScript no navegador fica-lhes invisível, por isso não o podem citar nem resumir. É por isso que comparamos a página final no navegador com o HTML que um crawler recebe.",
+        "it": "Molti crawler di IA (ad es. GPTBot, ClaudeBot, PerplexityBot) non eseguono JavaScript. Leggono solo l’HTML che il server consegna. Ciò che viene caricato dopo tramite JavaScript nel browser resta loro invisibile, quindi non possono né citarlo né riassumerlo. Per questo confrontiamo la pagina finita nel browser con l’HTML che riceve un crawler."
+      },
+      "fix": {
+        "en": "A developer or the web agency changes the site so that the main content is already in the HTML from the server (server-side rendering, static export or prerendering). The editorial team cannot fix this in the CMS.",
+        "de": "Ein Entwickler oder die Web-Agentur stellt die Website so um, dass der Hauptinhalt schon im HTML vom Server steht (serverseitiges Rendern, statischer Export oder Prerendering). Die Redaktion kann das im CMS nicht beheben.",
+        "fr": "Un développeur ou l’agence web modifie le site pour que le contenu principal figure déjà dans le HTML du serveur (rendu côté serveur, export statique ou prérendu). La rédaction ne peut pas corriger cela dans le CMS.",
+        "es": "Un desarrollador o la agencia web cambia el sitio para que el contenido principal ya esté en el HTML del servidor (renderizado en servidor, exportación estática o prerenderizado). El equipo editorial no puede solucionarlo en el CMS.",
+        "pt": "Um programador ou a agência web altera o site para que o conteúdo principal já esteja no HTML do servidor (renderização no servidor, exportação estática ou pré-renderização). A equipa editorial não consegue resolver isto no CMS.",
+        "it": "Uno sviluppatore o l’agenzia web modifica il sito in modo che il contenuto principale sia già nell’HTML del server (rendering lato server, esportazione statica o prerendering). La redazione non può risolverlo nel CMS."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "sitemap",
+      "slug": "sitemap",
+      "category": "machineReadability",
+      "weight": 1,
+      "when": "Live analysis of a page on the web",
+      "name": {
+        "en": "XML sitemap",
+        "de": "XML-Sitemap",
+        "fr": "Sitemap XML",
+        "es": "Sitemap XML",
+        "pt": "Sitemap XML",
+        "it": "Sitemap XML"
+      },
+      "why": {
+        "en": "An XML sitemap lists the pages of a site, ideally with the date of their last change (lastmod). Search engines use it to find new pages and to decide what to fetch again. Bing, whose index feeds Copilot and parts of ChatGPT Search, says it relies heavily on lastmod. A page missing from the sitemap is only found through links, and an outdated copy then stays in the AI answers longer. Checked in the live analysis only.",
+        "de": "Eine XML-Sitemap listet die Seiten einer Website auf, idealerweise mit dem Datum der letzten Änderung (lastmod). Suchmaschinen finden darüber neue Seiten und entscheiden, was sie erneut abrufen. Bing, dessen Index Copilot und Teile von ChatGPT Search speist, stützt sich nach eigener Aussage stark auf lastmod. Eine Seite, die in der Sitemap fehlt, wird nur über Links gefunden, und eine veraltete Fassung bleibt länger in den KI-Antworten. Geprüft nur bei der Live-Analyse.",
+        "fr": "Un sitemap XML liste les pages d’un site, idéalement avec la date de leur dernière modification (lastmod). Les moteurs de recherche s’en servent pour trouver les nouvelles pages et décider quoi récupérer à nouveau. Bing, dont l’index alimente Copilot et une partie de ChatGPT Search, dit s’appuyer fortement sur lastmod. Une page absente du sitemap n’est trouvée que par des liens, et une version périmée reste plus longtemps dans les réponses d’IA. Vérifié uniquement lors de l’analyse en direct.",
+        "es": "Un sitemap XML enumera las páginas de un sitio, idealmente con la fecha de su último cambio (lastmod). Los buscadores lo usan para encontrar páginas nuevas y decidir qué volver a recuperar. Bing, cuyo índice alimenta Copilot y parte de ChatGPT Search, dice apoyarse mucho en lastmod. Una página que falta en el sitemap solo se encuentra por enlaces, y una versión desfasada se queda más tiempo en las respuestas de IA. Se comprueba solo en el análisis en vivo.",
+        "pt": "Um sitemap XML lista as páginas de um site, idealmente com a data da última alteração (lastmod). Os motores de busca usam-no para encontrar páginas novas e decidir o que voltar a obter. O Bing, cujo índice alimenta o Copilot e parte do ChatGPT Search, diz apoiar-se muito no lastmod. Uma página que falta no sitemap só é encontrada por links, e uma versão desatualizada fica mais tempo nas respostas de IA. Verificado apenas na análise em direto.",
+        "it": "Una sitemap XML elenca le pagine di un sito, idealmente con la data dell’ultima modifica (lastmod). I motori di ricerca la usano per trovare nuove pagine e decidere cosa riprendere. Bing, il cui indice alimenta Copilot e parte di ChatGPT Search, dichiara di basarsi molto su lastmod. Una pagina assente dalla sitemap viene trovata solo tramite link, e una versione superata resta più a lungo nelle risposte IA. Controllata solo nell’analisi dal vivo."
+      },
+      "fix": {
+        "en": "The web agency enables the sitemap in the CMS or SEO plugin (most systems generate /sitemap.xml automatically) and adds a “Sitemap: https://…/sitemap.xml” line to robots.txt.",
+        "de": "Die Web-Agentur aktiviert die Sitemap im CMS oder SEO-Plugin (die meisten Systeme erzeugen /sitemap.xml automatisch) und ergänzt in der robots.txt eine Zeile «Sitemap: https://…/sitemap.xml».",
+        "fr": "L’agence web active le sitemap dans le CMS ou le plugin SEO (la plupart des systèmes génèrent /sitemap.xml automatiquement) et ajoute au robots.txt une ligne « Sitemap: https://…/sitemap.xml ».",
+        "es": "La agencia web activa el sitemap en el CMS o en el plugin SEO (la mayoría de los sistemas generan /sitemap.xml automáticamente) y añade al robots.txt una línea «Sitemap: https://…/sitemap.xml».",
+        "pt": "A agência web ativa o sitemap no CMS ou no plugin de SEO (a maioria dos sistemas gera /sitemap.xml automaticamente) e acrescenta ao robots.txt uma linha «Sitemap: https://…/sitemap.xml».",
+        "it": "L’agenzia web attiva la sitemap nel CMS o nel plugin SEO (la maggior parte dei sistemi genera /sitemap.xml automaticamente) e aggiunge al robots.txt una riga «Sitemap: https://…/sitemap.xml»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "productData",
+      "slug": "product-data",
+      "category": "machineReadability",
+      "weight": 2,
+      "when": "Product pages",
+      "name": {
+        "en": "Product data (Schema.org)",
+        "de": "Produktdaten (Schema.org)",
+        "fr": "Données produit (Schema.org)",
+        "es": "Datos de producto (Schema.org)",
+        "pt": "Dados de produto (Schema.org)",
+        "it": "Dati prodotto (Schema.org)"
+      },
+      "why": {
+        "en": "Shopping answers in ChatGPT, Google AI Mode and Perplexity, like Google’s merchant listings, are built from structured product data: price and currency, availability, brand, a global identifier (GTIN) that matches the product across shops, images, ratings, shipping and returns. A product without these fields is described, but not listed with price and availability. Checked on product pages only.",
+        "de": "Einkaufsantworten in ChatGPT, Google AI Mode und Perplexity entstehen wie Googles Händlereinträge aus strukturierten Produktdaten: Preis und Währung, Verfügbarkeit, Marke, eine globale Kennung (GTIN), über die das Produkt shopübergreifend erkannt wird, Bilder, Bewertungen, Versand und Rückgabe. Ein Produkt ohne diese Angaben wird beschrieben, aber nicht mit Preis und Verfügbarkeit gelistet. Geprüft nur auf Produktseiten.",
+        "fr": "Les réponses shopping de ChatGPT, Google AI Mode et Perplexity, comme les fiches marchands de Google, reposent sur des données produit structurées : prix et devise, disponibilité, marque, un identifiant global (GTIN) qui rapproche le produit entre boutiques, images, avis, livraison et retours. Un produit sans ces champs est décrit, mais pas listé avec prix et disponibilité. Vérifié uniquement sur les pages produit.",
+        "es": "Las respuestas de compra de ChatGPT, Google AI Mode y Perplexity, igual que las fichas de comerciante de Google, se basan en datos de producto estructurados: precio y moneda, disponibilidad, marca, un identificador global (GTIN) que asocia el producto entre tiendas, imágenes, valoraciones, envío y devoluciones. Un producto sin estos campos se describe, pero no se lista con precio y disponibilidad. Solo se comprueba en páginas de producto.",
+        "pt": "As respostas de compras do ChatGPT, Google AI Mode e Perplexity, tal como as fichas de comerciante do Google, baseiam-se em dados de produto estruturados: preço e moeda, disponibilidade, marca, um identificador global (GTIN) que associa o produto entre lojas, imagens, avaliações, envio e devoluções. Um produto sem estes campos é descrito, mas não listado com preço e disponibilidade. Verificado apenas em páginas de produto.",
+        "it": "Le risposte shopping di ChatGPT, Google AI Mode e Perplexity, come le schede commerciante di Google, nascono da dati prodotto strutturati: prezzo e valuta, disponibilità, marca, un identificativo globale (GTIN) che associa il prodotto tra negozi, immagini, recensioni, spedizione e resi. Un prodotto senza questi campi viene descritto, ma non elencato con prezzo e disponibilità. Controllato solo sulle pagine prodotto."
+      },
+      "fix": {
+        "en": "The web agency or the shop system outputs a complete Product block per product page: name, image, description, brand, gtin13 (or mpn), offers with price, priceCurrency and availability, plus aggregateRating when reviews exist and shippingDetails / hasMerchantReturnPolicy. Most shop systems (Shopify, WooCommerce, Shopware) do this with the right theme or SEO app; the GTIN usually has to be entered in the product data.",
+        "de": "Die Web-Agentur oder das Shopsystem gibt pro Produktseite einen vollständigen Product-Block aus: name, image, description, brand, gtin13 (oder mpn), offers mit price, priceCurrency und availability, dazu aggregateRating, wenn es Bewertungen gibt, und shippingDetails / hasMerchantReturnPolicy. Die meisten Shopsysteme (Shopify, WooCommerce, Shopware) können das mit passendem Theme oder SEO-App; die GTIN muss meist in den Produktdaten erfasst werden.",
+        "fr": "L’agence web ou la boutique génère un bloc Product complet par page produit : name, image, description, brand, gtin13 (ou mpn), offers avec price, priceCurrency et availability, plus aggregateRating s’il y a des avis et shippingDetails / hasMerchantReturnPolicy. La plupart des boutiques (Shopify, WooCommerce, Shopware) le font avec le bon thème ou une app SEO ; le GTIN doit généralement être saisi dans les données produit.",
+        "es": "La agencia web o la tienda genera un bloque Product completo por página de producto: name, image, description, brand, gtin13 (o mpn), offers con price, priceCurrency y availability, además de aggregateRating si hay valoraciones y shippingDetails / hasMerchantReturnPolicy. La mayoría de tiendas (Shopify, WooCommerce, Shopware) lo hacen con el tema o la app SEO adecuados; el GTIN suele tener que introducirse en los datos del producto.",
+        "pt": "A agência web ou a loja gera um bloco Product completo por página de produto: name, image, description, brand, gtin13 (ou mpn), offers com price, priceCurrency e availability, além de aggregateRating quando há avaliações e shippingDetails / hasMerchantReturnPolicy. A maioria das lojas (Shopify, WooCommerce, Shopware) fá-lo com o tema ou a app de SEO adequados; o GTIN costuma ter de ser registado nos dados do produto.",
+        "it": "L’agenzia web o il negozio genera un blocco Product completo per pagina prodotto: name, image, description, brand, gtin13 (o mpn), offers con price, priceCurrency e availability, più aggregateRating se ci sono recensioni e shippingDetails / hasMerchantReturnPolicy. La maggior parte dei negozi (Shopify, WooCommerce, Shopware) lo fa con il tema o l’app SEO adatti; il GTIN va di solito inserito nei dati prodotto."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "localBusiness",
+      "slug": "local-business",
+      "category": "machineReadability",
+      "weight": 1.5,
+      "when": "Local businesses",
+      "name": {
+        "en": "Location data (LocalBusiness)",
+        "de": "Standortdaten (LocalBusiness)",
+        "fr": "Données de localisation (LocalBusiness)",
+        "es": "Datos de ubicación (LocalBusiness)",
+        "pt": "Dados de localização (LocalBusiness)",
+        "it": "Dati di sede (LocalBusiness)"
+      },
+      "why": {
+        "en": "For local questions (“best carpenter in Zurich”, “bakery open on Sunday”) AI answers and Google Maps look for businesses with clear location data: a LocalBusiness block with address, phone, opening hours and coordinates. They trust it more when it matches what the page shows and what the Google Business profile says. Checked when the page carries LocalBusiness markup, or when the start or contact page shows an address together with opening hours.",
+        "de": "Bei lokalen Fragen («bester Schreiner in Zürich», «Bäckerei am Sonntag offen») suchen KI-Antworten und Google Maps nach Geschäften mit klaren Standortdaten: einem LocalBusiness-Block mit Adresse, Telefon, Öffnungszeiten und Koordinaten. Sie vertrauen ihm mehr, wenn er mit der Seite und dem Google-Unternehmensprofil übereinstimmt. Geprüft, wenn die Seite LocalBusiness-Daten trägt oder die Start- bzw. Kontaktseite eine Adresse zusammen mit Öffnungszeiten zeigt.",
+        "fr": "Pour les questions locales (« meilleur menuisier à Genève », « boulangerie ouverte le dimanche »), les réponses IA et Google Maps cherchent des commerces aux données de localisation claires : un bloc LocalBusiness avec adresse, téléphone, horaires et coordonnées. Ils s’y fient davantage s’il correspond à la page et à la fiche Google Business. Vérifié quand la page porte des données LocalBusiness, ou quand la page d’accueil ou de contact affiche une adresse avec des horaires.",
+        "es": "En preguntas locales («mejor carpintero en Zúrich», «panadería abierta el domingo»), las respuestas de IA y Google Maps buscan negocios con datos de ubicación claros: un bloque LocalBusiness con dirección, teléfono, horario y coordenadas. Confían más en él si coincide con la página y con el perfil de Google Business. Se comprueba cuando la página lleva datos LocalBusiness o cuando la página de inicio o de contacto muestra una dirección junto con un horario.",
+        "pt": "Em perguntas locais («melhor carpinteiro em Zurique», «padaria aberta ao domingo»), as respostas de IA e o Google Maps procuram negócios com dados de localização claros: um bloco LocalBusiness com morada, telefone, horário e coordenadas. Confiam mais nele quando coincide com a página e com o perfil do Google Business. Verificado quando a página tem dados LocalBusiness ou quando a página inicial ou de contacto mostra uma morada com horário.",
+        "it": "Per le domande locali («miglior falegname a Lugano», «panetteria aperta la domenica») le risposte IA e Google Maps cercano attività con dati di sede chiari: un blocco LocalBusiness con indirizzo, telefono, orari e coordinate. Se ne fidano di più quando corrisponde alla pagina e al profilo Google Business. Controllato quando la pagina contiene dati LocalBusiness, o quando la home page o la pagina contatti mostra un indirizzo insieme agli orari."
+      },
+      "fix": {
+        "en": "The web agency adds a LocalBusiness block (or the fitting subtype, e.g. Restaurant, Bakery, Dentist) to the start or contact page: name, address (streetAddress, postalCode, addressLocality), telephone, openingHoursSpecification and geo. Use exactly the same address and phone as on the page and in the Google Business profile.",
+        "de": "Die Web-Agentur ergänzt auf der Start- oder Kontaktseite einen LocalBusiness-Block (oder den passenden Untertyp, z.B. Restaurant, Bakery, Dentist): name, address (streetAddress, postalCode, addressLocality), telephone, openingHoursSpecification und geo. Adresse und Telefon genau so wie auf der Seite und im Google-Unternehmensprofil.",
+        "fr": "L’agence web ajoute sur la page d’accueil ou de contact un bloc LocalBusiness (ou le sous-type adapté, p. ex. Restaurant, Bakery, Dentist) : name, address (streetAddress, postalCode, addressLocality), telephone, openingHoursSpecification et geo. Adresse et téléphone exactement comme sur la page et dans la fiche Google Business.",
+        "es": "La agencia web añade en la página de inicio o de contacto un bloque LocalBusiness (o el subtipo adecuado, p. ej. Restaurant, Bakery, Dentist): name, address (streetAddress, postalCode, addressLocality), telephone, openingHoursSpecification y geo. Dirección y teléfono exactamente como en la página y en el perfil de Google Business.",
+        "pt": "A agência web acrescenta na página inicial ou de contacto um bloco LocalBusiness (ou o subtipo adequado, p. ex. Restaurant, Bakery, Dentist): name, address (streetAddress, postalCode, addressLocality), telephone, openingHoursSpecification e geo. Morada e telefone exatamente como na página e no perfil do Google Business.",
+        "it": "L’agenzia web aggiunge alla home page o alla pagina contatti un blocco LocalBusiness (o il sottotipo adatto, es. Restaurant, Bakery, Dentist): name, address (streetAddress, postalCode, addressLocality), telephone, openingHoursSpecification e geo. Indirizzo e telefono esattamente come sulla pagina e nel profilo Google Business."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "facts",
+      "slug": "facts",
+      "category": "aiCitation",
+      "weight": 2,
+      "when": null,
+      "name": {
+        "en": "Citable fact statements",
+        "de": "Zitierbare Faktenaussagen",
+        "fr": "Déclarations factuelles citables",
+        "es": "Declaraciones factuales citables",
+        "pt": "Declarações factuais citáveis",
+        "it": "Dichiarazioni fattuali citabili"
+      },
+      "why": {
+        "en": "AI systems prefer to cite short, verifiable statements with a figure and context, such as “In 2024 the share rose to 35%”. General wording without figures is rarely picked up.",
+        "de": "KI-Systeme zitieren am liebsten kurze, überprüfbare Aussagen mit Zahl und Bezug, etwa «2024 stieg der Anteil auf 35 %». Allgemeine Formulierungen ohne Zahlen werden selten übernommen.",
+        "fr": "Les systèmes d’IA citent de préférence des affirmations courtes et vérifiables, avec un chiffre et un contexte, comme « En 2024, la part est passée à 35 % ». Les formulations générales sans chiffres sont rarement reprises.",
+        "es": "Los sistemas de IA prefieren citar afirmaciones breves y verificables, con una cifra y contexto, como «En 2024 la cuota subió al 35 %». Las formulaciones generales sin cifras rara vez se recogen.",
+        "pt": "Os sistemas de IA preferem citar afirmações curtas e verificáveis, com um número e contexto, como “Em 2024 a quota subiu para 35 %”. Formulações gerais sem números raramente são aproveitadas.",
+        "it": "I sistemi di IA citano volentieri affermazioni brevi e verificabili, con una cifra e un contesto, come «Nel 2024 la quota è salita al 35 %». Le formulazioni generiche senza cifre vengono riprese raramente."
+      },
+      "fix": {
+        "en": "Add concrete figures with context and source: quantities, shares, amounts, years with context (“according to the Federal Office of Energy, the share rose to 35% in 2024”). The editorial team can do this in the CMS. A template is under “Recommendations” → “Show snippet”.",
+        "de": "Ergänzen Sie konkrete Zahlen mit Bezug und Quelle: Mengen, Anteile, Beträge, Jahreszahlen mit Kontext («gemäss Bundesamt für Energie stieg der Anteil 2024 auf 35 %»). Das kann die Redaktion im CMS tun. Eine Vorlage finden Sie unter «Empfehlungen» → «Snippet anzeigen».",
+        "fr": "Ajoutez des chiffres concrets avec contexte et source : quantités, parts, montants, années avec contexte (« selon l’Office fédéral de l’énergie, la part est passée à 35 % en 2024 »). La rédaction peut le faire dans le CMS. Un modèle se trouve sous « Recommandations » → « Afficher le snippet ».",
+        "es": "Añada cifras concretas con contexto y fuente: cantidades, cuotas, importes, años con contexto («según la Oficina Federal de Energía, la cuota subió al 35 % en 2024»). La redacción puede hacerlo en el CMS. Encontrará una plantilla en «Recomendaciones» → «Mostrar snippet».",
+        "pt": "Acrescente números concretos com contexto e fonte: quantidades, quotas, valores, anos com contexto (“segundo o Serviço Federal de Energia, a quota subiu para 35 % em 2024”). A equipa editorial pode fazê-lo no CMS. Encontra um modelo em “Recomendações” → “Mostrar snippet”.",
+        "it": "Aggiunga cifre concrete con contesto e fonte: quantità, quote, importi, anni con contesto («secondo l’Ufficio federale dell’energia, nel 2024 la quota è salita al 35 %»). La redazione può farlo nel CMS. Trova un modello in «Raccomandazioni» → «Mostra snippet»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Citable numbers/statistics with source references -->\n<section>\n  <h2>{{TOPIC}} in numbers</h2>\n  <ul>\n    <li><strong>{{NUMBER_1}}</strong> {{CONTEXT_1}}\n      (Source: <a href=\"{{SOURCE_URL_1}}\">{{SOURCE_NAME_1}}</a>, {{YEAR_1}})</li>\n    <li><strong>{{NUMBER_2}}</strong> {{CONTEXT_2}}\n      (Source: <a href=\"{{SOURCE_URL_2}}\">{{SOURCE_NAME_2}}</a>, {{YEAR_2}})</li>\n  </ul>\n</section>",
+        "note": "Numbers + sources = quotable evidence AI assistants prefer."
+      }
+    },
+    {
+      "id": "faq",
+      "slug": "faq",
+      "category": "aiCitation",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "FAQ / Q&A sections",
+        "de": "FAQ- / Frage-Antwort-Sektionen",
+        "fr": "Sections FAQ / Questions-réponses",
+        "es": "Secciones FAQ / Preguntas-respuestas",
+        "pt": "Seções FAQ / Perguntas-respostas",
+        "it": "Sezioni FAQ / Domande-risposte"
+      },
+      "why": {
+        "en": "People ask AI assistants questions. If your page has the matching question with a direct answer below it, an AI system can take over that answer and name your page as the source. This only works if the answer is in the HTML. Google has shown FAQ results in search only for government and health sites since 2023; for AI systems the markup still counts.",
+        "de": "Menschen stellen KI-Assistenten Fragen. Steht auf Ihrer Seite die passende Frage mit einer direkten Antwort darunter, kann ein KI-System diese Antwort übernehmen und Ihre Seite als Quelle nennen. Das funktioniert nur, wenn die Antwort im HTML steht. Google zeigt FAQ-Ergebnisse in der Suche seit 2023 nur noch für Behörden- und Gesundheitsseiten; für KI-Systeme zählt die Auszeichnung weiterhin.",
+        "fr": "Les gens posent des questions aux assistants d’IA. Si votre page contient la question correspondante avec une réponse directe en dessous, un système d’IA peut reprendre cette réponse et citer votre page comme source. Cela ne fonctionne que si la réponse figure dans le HTML. Depuis 2023, Google n’affiche les résultats FAQ que pour les sites gouvernementaux et de santé ; pour les systèmes d’IA, le balisage compte toujours.",
+        "es": "La gente hace preguntas a los asistentes de IA. Si su página tiene la pregunta correspondiente con una respuesta directa debajo, un sistema de IA puede tomar esa respuesta y citar su página como fuente. Esto solo funciona si la respuesta está en el HTML. Desde 2023, Google solo muestra resultados de FAQ para sitios gubernamentales y de salud; para los sistemas de IA el marcado sigue contando.",
+        "pt": "As pessoas fazem perguntas aos assistentes de IA. Se a sua página tiver a pergunta correspondente com uma resposta direta por baixo, um sistema de IA pode aproveitar essa resposta e citar a sua página como fonte. Isto só funciona se a resposta estiver no HTML. Desde 2023, o Google só mostra resultados de FAQ para sites governamentais e de saúde; para os sistemas de IA, a marcação continua a contar.",
+        "it": "Le persone fanno domande agli assistenti di IA. Se la sua pagina contiene la domanda giusta con una risposta diretta sotto, un sistema di IA può riprendere quella risposta e citare la sua pagina come fonte. Funziona solo se la risposta è nell’HTML. Dal 2023 Google mostra i risultati FAQ solo per siti governativi e sanitari; per i sistemi di IA il markup conta ancora."
+      },
+      "fix": {
+        "en": "Add a section with the questions your readers actually ask, each with an answer of two to four sentences. The editorial team can do this in the CMS. The web agency adds an FAQPage schema in the template; a template is under “Recommendations” → “Show snippet”.",
+        "de": "Ergänzen Sie einen Abschnitt mit den Fragen, die Ihre Leserinnen und Leser wirklich stellen, je mit einer Antwort von zwei bis vier Sätzen. Das kann die Redaktion im CMS tun. Die Webagentur ergänzt im Template ein FAQPage-Schema; eine Vorlage finden Sie unter «Empfehlungen» → «Snippet anzeigen».",
+        "fr": "Ajoutez une section avec les questions que vos lecteurs posent vraiment, chacune avec une réponse de deux à quatre phrases. La rédaction peut le faire dans le CMS. L’agence web ajoute un schéma FAQPage dans le gabarit ; un modèle se trouve sous « Recommandations » → « Afficher le snippet ».",
+        "es": "Añada una sección con las preguntas que sus lectores realmente hacen, cada una con una respuesta de dos a cuatro frases. La redacción puede hacerlo en el CMS. La agencia web añade un schema FAQPage en la plantilla; encontrará una plantilla en «Recomendaciones» → «Mostrar snippet».",
+        "pt": "Acrescente uma secção com as perguntas que os seus leitores realmente fazem, cada uma com uma resposta de duas a quatro frases. A equipa editorial pode fazê-lo no CMS. A agência web acrescenta um schema FAQPage no template; encontra um modelo em “Recomendações” → “Mostrar snippet”.",
+        "it": "Aggiunga una sezione con le domande che i suoi lettori pongono davvero, ciascuna con una risposta di due–quattro frasi. La redazione può farlo nel CMS. L’agenzia web aggiunge uno schema FAQPage nel template; trova un modello in «Raccomandazioni» → «Mostra snippet»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- FAQ section + FAQPage schema — AI prefers Q/A formats -->\n<section>\n  <h2>{{FAQ_HEADING}}</h2>\n  <details>\n    <summary>{{QUESTION_1}}</summary>\n    <p>{{ANSWER_1}}</p>\n  </details>\n  <details>\n    <summary>{{QUESTION_2}}</summary>\n    <p>{{ANSWER_2}}</p>\n  </details>\n</section>\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"{{QUESTION_1}}\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"{{ANSWER_1}}\" }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"{{QUESTION_2}}\",\n      \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"{{ANSWER_2}}\" }\n    }\n  ]\n}\n</script>",
+        "note": "Add at least 2 question/answer pairs. The schema mirrors the visible HTML."
+      }
+    },
+    {
+      "id": "sourcedClaims",
+      "slug": "sourced-claims",
+      "category": "aiCitation",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Claims with sources",
+        "de": "Aussagen mit Quellenangaben",
+        "fr": "Affirmations avec sources",
+        "es": "Afirmaciones con fuentes",
+        "pt": "Afirmações com fontes",
+        "it": "Affermazioni con fonti"
+      },
+      "why": {
+        "en": "An AI system can check a statement with a source and cite it with confidence. What counts are source references in the text and links to external sources in the body text. Phone and e-mail links, social media profiles, share buttons and links in the header or footer do not count, because they do not back up any statement.",
+        "de": "Eine Aussage mit Quelle kann ein KI-System prüfen und mit gutem Gewissen zitieren. Gezählt werden Quellenverweise im Text und Links auf externe Quellen im Fliesstext. Telefon- und E-Mail-Links, Social-Media-Profile, Teilen-Buttons und Links in Kopf- oder Fusszeile zählen nicht, weil sie keine Aussage belegen.",
+        "fr": "Un système d’IA peut vérifier une affirmation sourcée et la citer en confiance. Comptent les références de sources dans le texte et les liens vers des sources externes dans le corps du texte. Les liens téléphone et e-mail, les profils de réseaux sociaux, les boutons de partage et les liens de l’en-tête ou du pied de page ne comptent pas, car ils n’étayent aucune affirmation.",
+        "es": "Un sistema de IA puede comprobar una afirmación con fuente y citarla con confianza. Cuentan las referencias a fuentes en el texto y los enlaces a fuentes externas en el cuerpo del texto. Los enlaces de teléfono y correo, los perfiles de redes sociales, los botones de compartir y los enlaces de la cabecera o el pie de página no cuentan, porque no respaldan ninguna afirmación.",
+        "pt": "Um sistema de IA pode verificar uma afirmação com fonte e citá-la com confiança. Contam as referências a fontes no texto e os links para fontes externas no corpo do texto. Links de telefone e e-mail, perfis de redes sociais, botões de partilha e links no cabeçalho ou no rodapé não contam, porque não comprovam nenhuma afirmação.",
+        "it": "Un sistema di IA può verificare un’affermazione con fonte e citarla con fiducia. Contano i riferimenti a fonti nel testo e i link a fonti esterne nel corpo del testo. I link a telefono ed e-mail, i profili social, i pulsanti di condivisione e i link nell’intestazione o nel piè di pagina non contano, perché non documentano alcuna affermazione."
+      },
+      "fix": {
+        "en": "Back up figures and key statements where they appear: with a link to the original source or a reference like “(BFE, 2024)” and a source list at the end. The editorial team can do this in the CMS. A template is under “Recommendations” → “Show snippet”.",
+        "de": "Belegen Sie Zahlen und zentrale Aussagen dort, wo sie stehen: mit einem Link auf die Originalquelle oder einem Verweis wie «(BFE, 2024)» und einer Quellenliste am Ende. Das kann die Redaktion im CMS tun. Eine Vorlage finden Sie unter «Empfehlungen» → «Snippet anzeigen».",
+        "fr": "Étayez les chiffres et les affirmations clés là où ils apparaissent : avec un lien vers la source originale ou une référence comme « (OFEN, 2024) » et une liste de sources à la fin. La rédaction peut le faire dans le CMS. Un modèle se trouve sous « Recommandations » → « Afficher le snippet ».",
+        "es": "Respalde las cifras y las afirmaciones clave donde aparecen: con un enlace a la fuente original o una referencia como «(BFE, 2024)» y una lista de fuentes al final. La redacción puede hacerlo en el CMS. Encontrará una plantilla en «Recomendaciones» → «Mostrar snippet».",
+        "pt": "Comprove os números e as afirmações principais onde aparecem: com um link para a fonte original ou uma referência como “(BFE, 2024)” e uma lista de fontes no fim. A equipa editorial pode fazê-lo no CMS. Encontra um modelo em “Recomendações” → “Mostrar snippet”.",
+        "it": "Documenti cifre e affermazioni centrali dove compaiono: con un link alla fonte originale o un riferimento come «(UFE, 2024)» e un elenco delle fonti alla fine. La redazione può farlo nel CMS. Trova un modello in «Raccomandazioni» → «Mostra snippet»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Claim with linked source — verifiable by AI -->\n<p>\n  {{CLAIM_TEXT}}\n  <sup><a href=\"#source-1\" id=\"ref-1\">[1]</a></sup>\n</p>\n\n<section id=\"sources\">\n  <h2>Sources</h2>\n  <ol>\n    <li id=\"source-1\">\n      <a href=\"{{SOURCE_URL_1}}\" rel=\"noopener\" target=\"_blank\">{{SOURCE_TITLE_1}}</a>\n      — {{SOURCE_AUTHOR_OR_PUBLICATION_1}}, {{SOURCE_DATE_1}}\n    </li>\n  </ol>\n</section>",
+        "note": "Link every non-obvious claim to a trustworthy external source."
+      }
+    },
+    {
+      "id": "keyInfoUpfront",
+      "slug": "key-info-upfront",
+      "category": "aiCitation",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Key information upfront",
+        "de": "Kerninformationen am Anfang",
+        "fr": "Informations clés en début",
+        "es": "Información clave al inicio",
+        "pt": "Informações-chave no início",
+        "it": "Informazioni chiave all'inizio"
+      },
+      "why": {
+        "en": "AI systems and search engines give the start of a page the most weight. If the answer is right at the top, with a clear key statement and a figure, that is the part that gets cited. A long lead-in without a statement tends to be skipped.",
+        "de": "KI-Systeme und Suchmaschinen gewichten den Anfang einer Seite am stärksten. Steht die Antwort gleich oben, mit einer klaren Kernaussage und einer Zahl, wird genau dieser Teil zitiert. Eine lange Hinführung ohne Aussage wird eher übergangen.",
+        "fr": "Les systèmes d’IA et les moteurs de recherche accordent le plus de poids au début d’une page. Si la réponse se trouve tout en haut, avec une affirmation clé claire et un chiffre, c’est précisément cette partie qui est citée. Une longue introduction sans affirmation tend à être ignorée.",
+        "es": "Los sistemas de IA y los buscadores dan más peso al principio de una página. Si la respuesta está arriba del todo, con una afirmación clave clara y una cifra, es justo esa parte la que se cita. Una introducción larga sin afirmación tiende a pasarse por alto.",
+        "pt": "Os sistemas de IA e os motores de busca dão mais peso ao início de uma página. Se a resposta estiver logo no topo, com uma afirmação principal clara e um número, é precisamente essa parte que é citada. Uma introdução longa sem afirmação tende a ser ignorada.",
+        "it": "I sistemi di IA e i motori di ricerca danno il peso maggiore all’inizio di una pagina. Se la risposta è subito in alto, con un’affermazione chiave chiara e una cifra, è proprio quella parte a essere citata. Una lunga introduzione senza affermazioni tende a essere saltata."
+      },
+      "fix": {
+        "en": "Start the text with the answer: a short first paragraph (two to three sentences) that defines the topic in one sentence (“Security of supply is …”) and names the most important figure. The editorial team can do this in the CMS, and maintain the meta description there too. A template is under “Recommendations” → “Show snippet”.",
+        "de": "Beginnen Sie den Text mit der Antwort: ein kurzer erster Absatz (zwei bis drei Sätze), der das Thema in einem Satz definiert («Die Versorgungssicherheit ist …») und die wichtigste Zahl nennt. Das kann die Redaktion im CMS tun, ebenso die Meta-Beschreibung pflegen. Eine Vorlage finden Sie unter «Empfehlungen» → «Snippet anzeigen».",
+        "fr": "Commencez le texte par la réponse : un premier paragraphe court (deux à trois phrases) qui définit le sujet en une phrase (« La sécurité d’approvisionnement est … ») et cite le chiffre le plus important. La rédaction peut le faire dans le CMS et y gérer aussi la méta-description. Un modèle se trouve sous « Recommandations » → « Afficher le snippet ».",
+        "es": "Empiece el texto con la respuesta: un primer párrafo breve (dos o tres frases) que defina el tema en una frase («La seguridad de suministro es …») y mencione la cifra más importante. La redacción puede hacerlo en el CMS y gestionar allí también la meta descripción. Encontrará una plantilla en «Recomendaciones» → «Mostrar snippet».",
+        "pt": "Comece o texto com a resposta: um primeiro parágrafo curto (duas a três frases) que defina o tema numa frase (“A segurança do abastecimento é …”) e refira o número mais importante. A equipa editorial pode fazê-lo no CMS e gerir aí também a meta description. Encontra um modelo em “Recomendações” → “Mostrar snippet”.",
+        "it": "Inizi il testo con la risposta: un primo paragrafo breve (due–tre frasi) che definisca l’argomento in una frase («La sicurezza dell’approvvigionamento è …») e citi la cifra più importante. La redazione può farlo nel CMS e gestire lì anche la meta description. Trova un modello in «Raccomandazioni» → «Mostra snippet»."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Lead paragraph with TL;DR + key facts in first 150 words -->\n<h1>{{HEADLINE}}</h1>\n\n<p class=\"lead\">\n  <strong>{{ONE_SENTENCE_TLDR}}</strong>\n  {{TWO_TO_THREE_SENTENCES_WITH_KEY_FACTS_NUMBERS_AND_DEFINITIONS}}\n</p>",
+        "note": "The first 150 words decide whether AI cites you."
+      }
+    },
+    {
+      "id": "title_quality",
+      "slug": "title-quality",
+      "category": "onPageSeo",
+      "weight": 2,
+      "when": null,
+      "name": {
+        "en": "Page title quality",
+        "de": "Seitentitel-Qualität",
+        "fr": "Qualité du titre de page",
+        "es": "Calidad del título de página",
+        "pt": "Qualidade do título da página",
+        "it": "Qualità del titolo della pagina"
+      },
+      "why": {
+        "en": "The page title is the blue link in search results, the text in the browser tab and often the source label in AI answers. It is one of the strongest signals of what the page is about. At about 30 to 60 characters it fits completely into a Google result.",
+        "de": "Der Seitentitel steht als blauer Link in den Suchergebnissen, im Browser-Tab und oft als Quellenangabe in KI-Antworten. Er ist eines der stärksten Signale dafür, worum es auf der Seite geht. Mit etwa 30 bis 60 Zeichen passt er ganz in ein Google-Ergebnis.",
+        "fr": "Le titre de la page est le lien bleu dans les résultats de recherche, le texte de l’onglet du navigateur et souvent la mention de la source dans les réponses des IA. C’est l’un des signaux les plus forts sur le sujet de la page. Avec environ 30 à 60 caractères, il tient entièrement dans un résultat Google.",
+        "es": "El título de la página es el enlace azul en los resultados de búsqueda, el texto de la pestaña del navegador y a menudo la referencia de la fuente en las respuestas de la IA. Es una de las señales más fuertes sobre el tema de la página. Con unos 30 a 60 caracteres cabe entero en un resultado de Google.",
+        "pt": "O título da página é o link azul nos resultados de pesquisa, o texto do separador do navegador e muitas vezes a indicação da fonte nas respostas de IA. É um dos sinais mais fortes sobre o tema da página. Com cerca de 30 a 60 caracteres cabe por inteiro num resultado do Google.",
+        "it": "Il titolo della pagina è il link blu nei risultati di ricerca, il testo della scheda del browser e spesso l’indicazione della fonte nelle risposte dell’IA. È uno dei segnali più forti sull’argomento della pagina. Con circa 30–60 caratteri entra per intero in un risultato di Google."
+      },
+      "fix": {},
+      "fixCases": {
+        "en": [
+          {
+            "case": "missing",
+            "text": "The editorial team enters a page title in the CMS (often a separate “SEO title” or “meta title” field). If the field does not exist, the web agency adds the <title> tag to the template."
+          },
+          {
+            "case": "short",
+            "text": "The editorial team extends the SEO title in the CMS with the topic or the question the page answers."
+          },
+          {
+            "case": "long",
+            "text": "The editorial team shortens the SEO title in the CMS and puts the most important words first. If the system adds the site name automatically (e.g. “| Company name”), the web agency can shorten that suffix in the template."
+          }
+        ],
+        "de": [
+          {
+            "case": "missing",
+            "text": "Die Redaktion trägt im CMS einen Seitentitel ein (oft ein eigenes Feld «SEO-Titel» oder «Meta-Titel»). Gibt es das Feld nicht, ergänzt die Web-Agentur das <title>-Tag im Template."
+          },
+          {
+            "case": "short",
+            "text": "Die Redaktion ergänzt den SEO-Titel im CMS um das Thema oder die Frage, die die Seite beantwortet."
+          },
+          {
+            "case": "long",
+            "text": "Die Redaktion kürzt den SEO-Titel im CMS und stellt die wichtigsten Wörter an den Anfang. Hängt das System den Websitenamen automatisch an (z.B. «| Firmenname»), kann die Web-Agentur diesen Zusatz im Template kürzen."
+          }
+        ],
+        "fr": [
+          {
+            "case": "missing",
+            "text": "La rédaction saisit un titre dans le CMS (souvent un champ « Titre SEO » ou « Meta title »). Si ce champ n’existe pas, l’agence web ajoute la balise <title> dans le gabarit."
+          },
+          {
+            "case": "short",
+            "text": "La rédaction complète le titre SEO dans le CMS avec le sujet ou la question à laquelle la page répond."
+          },
+          {
+            "case": "long",
+            "text": "La rédaction raccourcit le titre SEO dans le CMS et place les mots les plus importants au début. Si le système ajoute automatiquement le nom du site (p. ex. « | Nom de l’entreprise »), l’agence web peut raccourcir ce suffixe dans le gabarit."
+          }
+        ],
+        "es": [
+          {
+            "case": "missing",
+            "text": "El equipo editorial introduce un título en el CMS (a menudo un campo «Título SEO» o «Meta title»). Si el campo no existe, la agencia web añade la etiqueta <title> a la plantilla."
+          },
+          {
+            "case": "short",
+            "text": "El equipo editorial amplía el título SEO en el CMS con el tema o la pregunta que responde la página."
+          },
+          {
+            "case": "long",
+            "text": "El equipo editorial acorta el título SEO en el CMS y pone las palabras más importantes al principio. Si el sistema añade automáticamente el nombre del sitio (p. ej. «| Nombre de la empresa»), la agencia web puede acortar ese añadido en la plantilla."
+          }
+        ],
+        "pt": [
+          {
+            "case": "missing",
+            "text": "A equipa editorial introduz um título no CMS (muitas vezes um campo «Título SEO» ou «Meta title»). Se o campo não existir, a agência web acrescenta a etiqueta <title> ao modelo."
+          },
+          {
+            "case": "short",
+            "text": "A equipa editorial completa o título SEO no CMS com o tema ou a pergunta a que a página responde."
+          },
+          {
+            "case": "long",
+            "text": "A equipa editorial encurta o título SEO no CMS e coloca as palavras mais importantes no início. Se o sistema acrescentar automaticamente o nome do site (p. ex. «| Nome da empresa»), a agência web pode encurtar esse sufixo no modelo."
+          }
+        ],
+        "it": [
+          {
+            "case": "missing",
+            "text": "La redazione inserisce un titolo nel CMS (spesso un campo «Titolo SEO» o «Meta title»). Se il campo non esiste, l’agenzia web aggiunge il tag <title> al template."
+          },
+          {
+            "case": "short",
+            "text": "La redazione completa il titolo SEO nel CMS con l’argomento o la domanda a cui la pagina risponde."
+          },
+          {
+            "case": "long",
+            "text": "La redazione accorcia il titolo SEO nel CMS e mette all’inizio le parole più importanti. Se il sistema aggiunge automaticamente il nome del sito (ad es. «| Nome azienda»), l’agenzia web può accorciare questo suffisso nel template."
+          }
+        ]
+      },
+      "snippet": null
+    },
+    {
+      "id": "meta_description",
+      "slug": "meta-description",
+      "category": "onPageSeo",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Meta description",
+        "de": "Meta-Description",
+        "fr": "Méta-description",
+        "es": "Meta descripción",
+        "pt": "Meta description",
+        "it": "Meta description"
+      },
+      "why": {
+        "en": "The meta description is the short text under the title in search results. It influences whether people click, and it helps systems place the page’s content. Google sometimes replaces it with its own excerpt, but often uses it.",
+        "de": "Die Meta-Description ist der kurze Text unter dem Titel in den Suchergebnissen. Sie entscheidet mit, ob jemand klickt, und hilft Systemen, den Inhalt der Seite einzuordnen. Google ersetzt sie manchmal durch einen eigenen Auszug, verwendet sie aber oft.",
+        "fr": "La meta description est le court texte sous le titre dans les résultats de recherche. Elle influence le clic et aide les systèmes à situer le contenu de la page. Google la remplace parfois par son propre extrait, mais l’utilise souvent.",
+        "es": "La meta description es el texto breve bajo el título en los resultados de búsqueda. Influye en si alguien hace clic y ayuda a los sistemas a situar el contenido de la página. Google a veces la sustituye por un extracto propio, pero a menudo la usa.",
+        "pt": "A meta description é o texto curto por baixo do título nos resultados de pesquisa. Influencia se alguém clica e ajuda os sistemas a enquadrar o conteúdo da página. O Google por vezes substitui-a por um excerto próprio, mas usa-a com frequência.",
+        "it": "La meta description è il breve testo sotto il titolo nei risultati di ricerca. Influisce sulla decisione di cliccare e aiuta i sistemi a inquadrare il contenuto della pagina. Google a volte la sostituisce con un estratto proprio, ma spesso la usa."
+      },
+      "fix": {},
+      "fixCases": {
+        "en": [
+          {
+            "case": "missing",
+            "text": "The editorial team writes two sentences in the CMS “meta description” field (often in the SEO section) saying what the page offers. If the field does not exist, the web agency adds it to the template."
+          },
+          {
+            "case": "short",
+            "text": "The editorial team extends the meta description in the CMS to two sentences: what the page is about and what readers learn there."
+          },
+          {
+            "case": "long",
+            "text": "The editorial team shortens the meta description in the CMS and puts the key message first."
+          }
+        ],
+        "de": [
+          {
+            "case": "missing",
+            "text": "Die Redaktion schreibt im CMS-Feld «Meta-Description» (oft im SEO-Bereich) zwei Sätze dazu, was die Seite bietet. Gibt es das Feld nicht, ergänzt die Web-Agentur es im Template."
+          },
+          {
+            "case": "short",
+            "text": "Die Redaktion erweitert die Meta-Description im CMS auf zwei Sätze: worum es geht und was man auf der Seite erfährt."
+          },
+          {
+            "case": "long",
+            "text": "Die Redaktion kürzt die Meta-Description im CMS und stellt die Kernaussage an den Anfang."
+          }
+        ],
+        "fr": [
+          {
+            "case": "missing",
+            "text": "La rédaction écrit dans le champ « Meta description » du CMS (souvent dans la section SEO) deux phrases sur ce que la page propose. Si ce champ n’existe pas, l’agence web l’ajoute au gabarit."
+          },
+          {
+            "case": "short",
+            "text": "La rédaction étoffe la meta description dans le CMS en deux phrases : le sujet et ce que l’on apprend sur la page."
+          },
+          {
+            "case": "long",
+            "text": "La rédaction raccourcit la meta description dans le CMS et place le message principal au début."
+          }
+        ],
+        "es": [
+          {
+            "case": "missing",
+            "text": "El equipo editorial escribe en el campo «Meta description» del CMS (a menudo en la sección SEO) dos frases sobre lo que ofrece la página. Si el campo no existe, la agencia web lo añade a la plantilla."
+          },
+          {
+            "case": "short",
+            "text": "El equipo editorial amplía la meta description en el CMS a dos frases: de qué trata y qué se aprende en la página."
+          },
+          {
+            "case": "long",
+            "text": "El equipo editorial acorta la meta description en el CMS y pone el mensaje principal al principio."
+          }
+        ],
+        "pt": [
+          {
+            "case": "missing",
+            "text": "A equipa editorial escreve no campo «Meta description» do CMS (muitas vezes na secção SEO) duas frases sobre o que a página oferece. Se o campo não existir, a agência web acrescenta-o ao modelo."
+          },
+          {
+            "case": "short",
+            "text": "A equipa editorial alarga a meta description no CMS para duas frases: de que se trata e o que se fica a saber na página."
+          },
+          {
+            "case": "long",
+            "text": "A equipa editorial encurta a meta description no CMS e coloca a mensagem principal no início."
+          }
+        ],
+        "it": [
+          {
+            "case": "missing",
+            "text": "La redazione scrive nel campo «Meta description» del CMS (spesso nella sezione SEO) due frasi su ciò che la pagina offre. Se il campo non esiste, l’agenzia web lo aggiunge al template."
+          },
+          {
+            "case": "short",
+            "text": "La redazione amplia la meta description nel CMS a due frasi: di cosa si tratta e cosa si scopre sulla pagina."
+          },
+          {
+            "case": "long",
+            "text": "La redazione accorcia la meta description nel CMS e mette all’inizio il messaggio principale."
+          }
+        ]
+      },
+      "snippet": null
+    },
+    {
+      "id": "image_alts",
+      "slug": "image-alts",
+      "category": "onPageSeo",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Image alt texts",
+        "de": "Bild-Alt-Texte",
+        "fr": "Textes alternatifs des images",
+        "es": "Textos alternativos de imágenes",
+        "pt": "Textos alternativos das imagens",
+        "it": "Testi alternativi delle immagini"
+      },
+      "why": {
+        "en": "Alt text describes an image in words. Screen readers read it aloud to blind people, and it is the only way search engines and AI systems learn what an image shows. Purely decorative images may have an empty alt text.",
+        "de": "Der Alt-Text beschreibt ein Bild in Worten. Screenreader lesen ihn blinden Menschen vor, und Suchmaschinen und KI-Systeme erfahren nur so, was auf dem Bild zu sehen ist. Rein dekorative Bilder dürfen einen leeren Alt-Text haben.",
+        "fr": "Le texte alt décrit une image avec des mots. Les lecteurs d’écran le lisent aux personnes aveugles, et c’est le seul moyen pour les moteurs de recherche et les IA de savoir ce que montre l’image. Les images purement décoratives peuvent avoir un texte alt vide.",
+        "es": "El texto alt describe una imagen con palabras. Los lectores de pantalla lo leen en voz alta a personas ciegas, y es la única forma en que buscadores y sistemas de IA saben qué muestra la imagen. Las imágenes puramente decorativas pueden tener un texto alt vacío.",
+        "pt": "O texto alt descreve uma imagem por palavras. Os leitores de ecrã leem-no em voz alta a pessoas cegas, e é a única forma de motores de pesquisa e sistemas de IA saberem o que a imagem mostra. Imagens puramente decorativas podem ter texto alt vazio.",
+        "it": "Il testo alt descrive un’immagine a parole. Gli screen reader lo leggono alle persone cieche, ed è l’unico modo in cui motori di ricerca e sistemi di IA sanno cosa mostra l’immagine. Le immagini puramente decorative possono avere un testo alt vuoto."
+      },
+      "fix": {
+        "en": "The editorial team adds alt text to the listed images in the CMS (often “alternative text” or “image description” in the media library): one short sentence on what can be seen. If the images come from the template (logos, icons), the web agency adds the attribute there.",
+        "de": "Die Redaktion ergänzt im CMS bei den genannten Bildern den Alt-Text (oft «Alternativtext» oder «Bildbeschreibung» in der Mediathek): ein kurzer Satz dazu, was zu sehen ist. Stammen die Bilder aus dem Template (Logos, Symbole), ergänzt die Web-Agentur das Attribut dort.",
+        "fr": "La rédaction ajoute dans le CMS le texte alt des images citées (souvent « texte alternatif » ou « description de l’image » dans la médiathèque) : une courte phrase sur ce que l’on voit. Si les images viennent du gabarit (logos, icônes), l’agence web ajoute l’attribut à cet endroit.",
+        "es": "El equipo editorial añade en el CMS el texto alt de las imágenes indicadas (a menudo «texto alternativo» o «descripción de la imagen» en la biblioteca de medios): una frase corta sobre lo que se ve. Si las imágenes vienen de la plantilla (logotipos, iconos), la agencia web añade el atributo allí.",
+        "pt": "A equipa editorial acrescenta no CMS o texto alt das imagens indicadas (muitas vezes «texto alternativo» ou «descrição da imagem» na biblioteca multimédia): uma frase curta sobre o que se vê. Se as imagens vierem do modelo (logótipos, ícones), a agência web acrescenta lá o atributo.",
+        "it": "La redazione aggiunge nel CMS il testo alt delle immagini indicate (spesso «testo alternativo» o «descrizione immagine» nella libreria media): una breve frase su ciò che si vede. Se le immagini provengono dal template (loghi, icone), l’agenzia web aggiunge l’attributo lì."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "indexability",
+      "slug": "indexability",
+      "category": "onPageSeo",
+      "weight": 2.5,
+      "when": null,
+      "name": {
+        "en": "Indexability and snippets (robots meta)",
+        "de": "Indexierbarkeit und Snippets (robots-Meta)",
+        "fr": "Indexabilité et extraits (méta robots)",
+        "es": "Indexabilidad y fragmentos (meta robots)",
+        "pt": "Indexabilidade e snippets (meta robots)",
+        "it": "Indicizzabilità e snippet (meta robots)"
+      },
+      "why": {
+        "en": "With “noindex” in its code, a page asks search engines not to include it. A page that is not in the index cannot be found through search, and AI search tools that build on search indexes do not know it either. “noindex” is often left over by mistake from a test environment. Snippet limits are the second half: “nosnippet”, a small “max-snippet” or data-nosnippet on the main text keep an indexed page from being quoted, and Google applies them to AI Overviews and AI Mode as well.",
+        "de": "Mit «noindex» im Seitencode bittet eine Seite Suchmaschinen, sie nicht aufzunehmen. Was nicht im Index ist, findet niemand über die Suche, und auch KI-Suchen, die auf Suchindizes aufbauen, kennen die Seite dann nicht. Oft bleibt «noindex» versehentlich aus einer Testumgebung stehen. Dazu kommen Snippet-Einschränkungen: «nosnippet», ein kleines «max-snippet» oder data-nosnippet auf dem Haupttext verhindern, dass eine indexierte Seite zitiert wird. Google wendet sie auch auf KI-Übersichten und den AI Mode an.",
+        "fr": "Avec « noindex » dans son code, une page demande aux moteurs de recherche de ne pas l’inclure. Une page absente de l’index est introuvable par la recherche, et les recherches IA qui s’appuient sur ces index ne la connaissent pas non plus. Souvent, « noindex » reste par erreur après un environnement de test. S’y ajoutent les limites d’extrait : « nosnippet », un petit « max-snippet » ou data-nosnippet sur le texte principal empêchent une page indexée d’être citée, et Google les applique aussi aux AI Overviews et à l’AI Mode.",
+        "es": "Con «noindex» en su código, una página pide a los buscadores que no la incluyan. Lo que no está en el índice no se encuentra en la búsqueda, y las búsquedas con IA que se basan en esos índices tampoco conocen la página. A menudo «noindex» queda por error de un entorno de pruebas. A ello se suman los límites de fragmento: «nosnippet», un «max-snippet» pequeño o data-nosnippet en el texto principal impiden que una página indexada se cite, y Google los aplica también a AI Overviews y AI Mode.",
+        "pt": "Com «noindex» no código, uma página pede aos motores de pesquisa que não a incluam. O que não está no índice não é encontrado na pesquisa, e as pesquisas com IA que se baseiam nesses índices também não conhecem a página. Muitas vezes o «noindex» fica por engano de um ambiente de testes. Somam-se os limites de snippet: «nosnippet», um «max-snippet» pequeno ou data-nosnippet no texto principal impedem que uma página indexada seja citada, e o Google aplica-os também ao AI Overviews e ao AI Mode.",
+        "it": "Con «noindex» nel codice, una pagina chiede ai motori di ricerca di non includerla. Ciò che non è nell’indice non si trova con la ricerca, e nemmeno le ricerche con IA basate su quegli indici conoscono la pagina. Spesso «noindex» rimane per errore da un ambiente di test. A ciò si aggiungono i limiti agli snippet: «nosnippet», un «max-snippet» ridotto o data-nosnippet sul testo principale impediscono che una pagina indicizzata venga citata, e Google li applica anche ad AI Overviews e AI Mode."
+      },
+      "fix": {
+        "en": "Check whether the block is intended. If not, the editorial team removes the “do not index” or “hide from search engines” option for this page in the CMS. If it is built into the template, the web agency removes it there.",
+        "de": "Prüfen Sie, ob die Sperre gewollt ist. Wenn nicht, entfernt die Redaktion im CMS die Option «Nicht indexieren» oder «Vor Suchmaschinen verbergen» für diese Seite. Ist sie im Template fest eingebaut, entfernt die Web-Agentur sie dort.",
+        "fr": "Vérifiez si ce blocage est voulu. Sinon, la rédaction désactive dans le CMS l’option « Ne pas indexer » ou « Masquer aux moteurs de recherche » pour cette page. Si elle est intégrée au gabarit, l’agence web la retire à cet endroit.",
+        "es": "Compruebe si el bloqueo es intencionado. Si no lo es, el equipo editorial desactiva en el CMS la opción «No indexar» u «Ocultar a los buscadores» para esta página. Si está fijada en la plantilla, la agencia web la elimina allí.",
+        "pt": "Verifique se o bloqueio é intencional. Se não for, a equipa editorial desativa no CMS a opção «Não indexar» ou «Ocultar dos motores de pesquisa» para esta página. Se estiver fixada no modelo, a agência web remove-a lá.",
+        "it": "Verificate se il blocco è voluto. Se no, la redazione disattiva nel CMS l’opzione «Non indicizzare» o «Nascondi ai motori di ricerca» per questa pagina. Se è fissata nel template, l’agenzia web la rimuove lì."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "viewport",
+      "slug": "viewport",
+      "category": "onPageSeo",
+      "weight": 1.5,
+      "when": null,
+      "name": {
+        "en": "Mobile viewport meta tag",
+        "de": "Mobile-Viewport-Meta-Tag",
+        "fr": "Méta viewport mobile",
+        "es": "Meta viewport móvil",
+        "pt": "Meta viewport mobile",
+        "it": "Meta viewport mobile"
+      },
+      "why": {
+        "en": "The viewport setting tells the phone browser that the page is built for small screens. Google evaluates pages in their mobile version first; a page without this setting counts as not mobile-friendly.",
+        "de": "Die Viewport-Angabe sagt dem Handy-Browser, dass die Seite für kleine Bildschirme gebaut ist. Google bewertet Seiten zuerst in der Mobilansicht; eine Seite ohne diese Angabe gilt als nicht mobilfreundlich.",
+        "fr": "La balise viewport indique au navigateur mobile que la page est conçue pour les petits écrans. Google évalue d’abord la version mobile des pages ; une page sans cette balise est considérée comme non adaptée aux mobiles.",
+        "es": "La etiqueta viewport indica al navegador del móvil que la página está hecha para pantallas pequeñas. Google evalúa primero la versión móvil; una página sin esta etiqueta se considera no apta para móviles.",
+        "pt": "A etiqueta viewport diz ao navegador do telemóvel que a página foi feita para ecrãs pequenos. O Google avalia primeiro a versão móvel; uma página sem esta etiqueta é considerada não adaptada a telemóveis.",
+        "it": "Il tag viewport dice al browser dello smartphone che la pagina è fatta per schermi piccoli. Google valuta prima la versione mobile; una pagina senza questo tag è considerata non ottimizzata per i dispositivi mobili."
+      },
+      "fix": {
+        "en": "The web agency adds the line <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> to the <head> of the template. This is a one-time change for the whole website.",
+        "de": "Die Web-Agentur ergänzt im <head> des Templates die Zeile <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">. Das ist eine einmalige Änderung für die ganze Website.",
+        "fr": "L’agence web ajoute dans le <head> du gabarit la ligne <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">. C’est une modification unique pour tout le site.",
+        "es": "La agencia web añade en el <head> de la plantilla la línea <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">. Es un cambio único para todo el sitio.",
+        "pt": "A agência web acrescenta no <head> do modelo a linha <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">. É uma alteração única para todo o site.",
+        "it": "L’agenzia web aggiunge nel <head> del template la riga <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">. È una modifica unica per tutto il sito."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "social_cards",
+      "slug": "social-cards",
+      "category": "onPageSeo",
+      "weight": 1,
+      "when": null,
+      "name": {
+        "en": "Open Graph & social cards",
+        "de": "Open Graph & Social Cards",
+        "fr": "Open Graph & cartes sociales",
+        "es": "Open Graph y tarjetas sociales",
+        "pt": "Open Graph e cards sociais",
+        "it": "Open Graph e social card"
+      },
+      "why": {
+        "en": "Open Graph and Twitter tags are invisible entries in the page code that control the preview when someone shares the link on LinkedIn, Facebook, X, WhatsApp or Teams. Without them the shared link looks bare or shows the wrong image, and it gets clicked less.",
+        "de": "Open-Graph- und Twitter-Tags sind unsichtbare Angaben im Seitencode. Sie bestimmen die Vorschau, wenn jemand den Link auf LinkedIn, Facebook, X, WhatsApp oder Teams teilt. Fehlen sie, sieht der geteilte Link karg aus oder zeigt das falsche Bild, und er wird seltener angeklickt.",
+        "fr": "Les balises Open Graph et Twitter sont des indications invisibles dans le code de la page. Elles déterminent l’aperçu quand quelqu’un partage le lien sur LinkedIn, Facebook, X, WhatsApp ou Teams. Sans elles, le lien partagé paraît pauvre ou montre la mauvaise image, et il est moins cliqué.",
+        "es": "Las etiquetas Open Graph y Twitter son datos invisibles en el código de la página. Determinan la vista previa cuando alguien comparte el enlace en LinkedIn, Facebook, X, WhatsApp o Teams. Sin ellas, el enlace compartido se ve pobre o muestra la imagen equivocada, y recibe menos clics.",
+        "pt": "As etiquetas Open Graph e Twitter são indicações invisíveis no código da página. Definem a pré-visualização quando alguém partilha o link no LinkedIn, Facebook, X, WhatsApp ou Teams. Sem elas, o link partilhado parece pobre ou mostra a imagem errada, e recebe menos cliques.",
+        "it": "I tag Open Graph e Twitter sono indicazioni invisibili nel codice della pagina. Determinano l’anteprima quando qualcuno condivide il link su LinkedIn, Facebook, X, WhatsApp o Teams. Senza di essi il link condiviso appare scarno o mostra l’immagine sbagliata, e riceve meno clic."
+      },
+      "fix": {
+        "en": "Usually the CMS or an SEO plugin generates these tags automatically from title, teaser and lead image. The web agency sets up the missing tags in the template (og:type “article” on articles). The editorial team makes sure every page has its own lead image.",
+        "de": "Meist erzeugt das CMS oder ein SEO-Plugin diese Tags automatisch aus Titel, Lead und Titelbild. Die Web-Agentur richtet die fehlenden Tags im Template ein (og:type «article» bei Artikeln). Die Redaktion sorgt dafür, dass jede Seite ein eigenes Titelbild hat.",
+        "fr": "Le plus souvent, le CMS ou une extension SEO génère ces balises automatiquement à partir du titre, du chapeau et de l’image principale. L’agence web configure les balises manquantes dans le gabarit (og:type « article » pour les articles). La rédaction veille à ce que chaque page ait sa propre image principale.",
+        "es": "Normalmente el CMS o un plugin SEO genera estas etiquetas automáticamente a partir del título, la entradilla y la imagen principal. La agencia web configura las etiquetas que faltan en la plantilla (og:type «article» en artículos). El equipo editorial se asegura de que cada página tenga su propia imagen principal.",
+        "pt": "Normalmente o CMS ou um plugin de SEO gera estas etiquetas automaticamente a partir do título, do lead e da imagem principal. A agência web configura as etiquetas em falta no modelo (og:type «article» nos artigos). A equipa editorial garante que cada página tem a sua própria imagem principal.",
+        "it": "Di solito il CMS o un plugin SEO genera questi tag automaticamente da titolo, sommario e immagine principale. L’agenzia web configura i tag mancanti nel template (og:type «article» sugli articoli). La redazione si assicura che ogni pagina abbia una propria immagine principale."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    },
+    {
+      "id": "canonical",
+      "slug": "canonical",
+      "category": "onPageSeo",
+      "weight": 1,
+      "when": null,
+      "name": {
+        "en": "Canonical tag",
+        "de": "Canonical-Tag",
+        "fr": "Balise canonique",
+        "es": "Etiqueta canónica",
+        "pt": "Tag canónica",
+        "it": "Tag canonico"
+      },
+      "why": {
+        "en": "The canonical tag names the official address of a page. When the same page can be reached under several addresses (with and without www, with tracking parameters), it tells search engines and AI systems which one to index and cite. If it points to another page, this page itself is usually not indexed.",
+        "de": "Das Canonical-Tag nennt die offizielle Adresse einer Seite. Ist dieselbe Seite unter mehreren Adressen erreichbar (mit und ohne www, mit Tracking-Parametern), wissen Suchmaschinen und KI-Systeme damit, welche sie aufnehmen und zitieren sollen. Zeigt es auf eine andere Seite, wird diese Seite selbst meist nicht aufgenommen.",
+        "fr": "La balise canonical indique l’adresse officielle d’une page. Quand la même page est accessible sous plusieurs adresses (avec et sans www, avec des paramètres de suivi), elle dit aux moteurs de recherche et aux IA laquelle indexer et citer. Si elle pointe vers une autre page, cette page-ci n’est généralement pas indexée.",
+        "es": "La etiqueta canonical indica la dirección oficial de una página. Si la misma página es accesible desde varias direcciones (con y sin www, con parámetros de seguimiento), dice a buscadores y sistemas de IA cuál indexar y citar. Si apunta a otra página, esta página normalmente no se indexa.",
+        "pt": "A etiqueta canonical indica o endereço oficial de uma página. Quando a mesma página está acessível em vários endereços (com e sem www, com parâmetros de rastreio), diz aos motores de pesquisa e sistemas de IA qual indexar e citar. Se apontar para outra página, esta página normalmente não é indexada.",
+        "it": "Il tag canonical indica l’indirizzo ufficiale di una pagina. Se la stessa pagina è raggiungibile da più indirizzi (con e senza www, con parametri di tracciamento), dice a motori di ricerca e sistemi di IA quale indicizzare e citare. Se punta a un’altra pagina, questa pagina di solito non viene indicizzata."
+      },
+      "fix": {
+        "en": "The web agency adds a canonical tag to the template that points to the page’s own address (template in the recommendations). Many CMS and SEO plugins do this with a setting.",
+        "de": "Die Web-Agentur ergänzt im Template ein Canonical-Tag, das auf die eigene Adresse der Seite zeigt (Vorlage in den Empfehlungen). Viele CMS und SEO-Plugins erledigen das per Einstellung.",
+        "fr": "L’agence web ajoute dans le gabarit une balise canonical qui pointe vers l’adresse de la page elle-même (modèle dans les recommandations). Beaucoup de CMS et d’extensions SEO le font via un réglage.",
+        "es": "La agencia web añade en la plantilla una etiqueta canonical que apunta a la propia dirección de la página (plantilla en las recomendaciones). Muchos CMS y plugins SEO lo hacen con un ajuste.",
+        "pt": "A agência web acrescenta ao modelo uma etiqueta canonical que aponta para o próprio endereço da página (modelo nas recomendações). Muitos CMS e plugins de SEO fazem isto com uma definição.",
+        "it": "L’agenzia web aggiunge al template un tag canonical che punta all’indirizzo della pagina stessa (modello nelle raccomandazioni). Molti CMS e plugin SEO lo fanno con un’impostazione."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": {
+        "language": "html",
+        "code": "<!-- Add inside the <head> section -->\n<link rel=\"canonical\" href=\"https://www.example.com/your-page/\">",
+        "note": "Place inside <head>; use the preferred URL of this exact page."
+      }
+    },
+    {
+      "id": "hreflang",
+      "slug": "hreflang",
+      "category": "onPageSeo",
+      "weight": 1,
+      "when": "Multilingual pages",
+      "name": {
+        "en": "Language versions (hreflang)",
+        "de": "Sprachversionen (hreflang)",
+        "fr": "Versions linguistiques (hreflang)",
+        "es": "Versiones de idioma (hreflang)",
+        "pt": "Versões de idioma (hreflang)",
+        "it": "Versioni linguistiche (hreflang)"
+      },
+      "why": {
+        "en": "hreflang links tell search engines which language versions of a page exist and which belongs to whom. Without them, a Swiss site in German, French and Italian easily ends up with the wrong version in search results and in AI answers built on them, or the versions compete as near duplicates. Only checked on pages that exist in several languages. Whether the other versions link back cannot be seen from this page.",
+        "de": "hreflang-Verweise sagen Suchmaschinen, welche Sprachversionen einer Seite es gibt und welche wem gehört. Ohne sie landet bei einer Schweizer Site auf Deutsch, Französisch und Italienisch leicht die falsche Version in den Suchergebnissen und in den KI-Antworten, die darauf aufbauen, oder die Versionen konkurrieren als fast gleiche Seiten. Geprüft nur auf Seiten, die es in mehreren Sprachen gibt. Ob die anderen Versionen zurückverweisen, ist von dieser Seite aus nicht zu sehen.",
+        "fr": "Les liens hreflang indiquent aux moteurs quelles versions linguistiques d’une page existent et à qui elles s’adressent. Sans eux, un site suisse en allemand, français et italien se retrouve vite avec la mauvaise version dans les résultats et dans les réponses d’IA qui s’en servent, ou les versions se concurrencent comme quasi-doublons. Vérifié uniquement sur les pages disponibles en plusieurs langues. Que les autres versions renvoient vers celle-ci ne se voit pas depuis cette page.",
+        "es": "Los enlaces hreflang indican a los buscadores qué versiones de idioma de una página existen y a quién corresponde cada una. Sin ellos, un sitio suizo en alemán, francés e italiano acaba fácilmente con la versión equivocada en los resultados y en las respuestas de IA basadas en ellos, o las versiones compiten como casi duplicados. Solo se comprueba en páginas disponibles en varios idiomas. Si las demás versiones enlazan de vuelta no se ve desde esta página.",
+        "pt": "As ligações hreflang dizem aos motores de busca que versões de idioma de uma página existem e a quem se destina cada uma. Sem elas, um site suíço em alemão, francês e italiano acaba facilmente com a versão errada nos resultados e nas respostas de IA baseadas neles, ou as versões competem como quase duplicados. Verificado apenas em páginas disponíveis em vários idiomas. Se as outras versões ligam de volta não se vê a partir desta página.",
+        "it": "I link hreflang dicono ai motori di ricerca quali versioni linguistiche di una pagina esistono e a chi è destinata ciascuna. Senza di essi un sito svizzero in tedesco, francese e italiano finisce facilmente con la versione sbagliata nei risultati e nelle risposte IA basate su di essi, oppure le versioni si fanno concorrenza come quasi duplicati. Controllato solo sulle pagine disponibili in più lingue. Se le altre versioni rimandano a questa non si vede da questa pagina."
+      },
+      "fix": {
+        "en": "The web agency adds a <link rel=\"alternate\" hreflang=\"…\" href=\"…\"> to the page head for every language version, including this page and an x-default (usually the language selection or the main language). Most multilingual CMS and SEO plugins generate this once the language versions are linked.",
+        "de": "Die Web-Agentur ergänzt im Seitenkopf für jede Sprachversion ein <link rel=\"alternate\" hreflang=\"…\" href=\"…\">, auch für diese Seite und ein x-default (meist die Sprachwahl oder die Hauptsprache). Die meisten mehrsprachigen CMS und SEO-Plugins erzeugen das, sobald die Sprachversionen verknüpft sind.",
+        "fr": "L’agence web ajoute dans l’en-tête un <link rel=\"alternate\" hreflang=\"…\" href=\"…\"> pour chaque version linguistique, y compris cette page et un x-default (souvent le choix de langue ou la langue principale). La plupart des CMS multilingues et plugins SEO le génèrent dès que les versions sont liées.",
+        "es": "La agencia web añade en la cabecera un <link rel=\"alternate\" hreflang=\"…\" href=\"…\"> para cada versión de idioma, también para esta página y un x-default (normalmente la selección de idioma o el idioma principal). La mayoría de los CMS multilingües y plugins SEO lo generan en cuanto las versiones están enlazadas.",
+        "pt": "A agência web acrescenta no cabeçalho um <link rel=\"alternate\" hreflang=\"…\" href=\"…\"> para cada versão de idioma, incluindo esta página e um x-default (normalmente a seleção de idioma ou o idioma principal). A maioria dos CMS multilingues e plugins de SEO gera isto assim que as versões estão ligadas.",
+        "it": "L’agenzia web aggiunge nell’intestazione un <link rel=\"alternate\" hreflang=\"…\" href=\"…\"> per ogni versione linguistica, compresa questa pagina e un x-default (di solito la scelta della lingua o la lingua principale). La maggior parte dei CMS multilingue e dei plugin SEO lo genera non appena le versioni sono collegate."
+      },
+      "fixCases": {
+        "en": [],
+        "de": [],
+        "fr": [],
+        "es": [],
+        "pt": [],
+        "it": []
+      },
+      "snippet": null
+    }
+  ],
+  "categoryWeights": {
+    "contentClarity": 6,
+    "answerability": 5,
+    "trustSources": 7,
+    "machineReadability": 15.5,
+    "aiCitation": 6.5,
+    "onPageSeo": 12
+  }
+}
