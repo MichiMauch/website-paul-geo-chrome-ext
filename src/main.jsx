@@ -2,6 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import Landing from "./landing/Landing.jsx";
 import RadiographLanding from "./v2/Radiograph.jsx";
+import CheckPage from "./v2/Check.jsx";
 import { LegalPage } from "./legal/Legal.jsx";
 import { PrivacyPolicyPage } from "./legal/PrivacyPolicy.jsx";
 import { ChangelogPage } from "./changelog/Changelog.jsx";
@@ -16,6 +17,7 @@ const PATH_VIEW = {
   "/legal-notice": "legal-notice",
   "/changelog": "changelog",
   "/tech-changelog": "tech-changelog",
+  "/check": "check",
   // The previous "Bold & Minimal" landing page, kept reachable after the
   // redesign so a rollback needs no deploy. /v2 still resolves for anyone
   // holding a link from the prototype phase.
@@ -58,6 +60,7 @@ function App() {
     case "changelog": return <HighlightsPage />;
     case "tech-changelog": return <ChangelogPage />;
     case "v1": return <Landing />;
+    case "check": return <CheckPage />;
     default: return <RadiographLanding />;
   }
 }

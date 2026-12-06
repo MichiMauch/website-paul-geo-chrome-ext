@@ -456,3 +456,54 @@
     display: inline;
   }
 }
+
+/* ---- /check: the address field. Film-dark, ruled, machine-lettered input;
+   the hairline lifts to the instrument's teal under focus. ---- */
+.rg-input {
+  min-width: 0;
+  padding: 16px 18px;
+  border: 0;
+  border-radius: 0;
+  background: var(--plate-void);
+  box-shadow: inset 0 0 0 1px var(--d2);
+  color: var(--d6);
+  font-family: var(--stamp);
+  font-size: clamp(15px, 1.2vw, 18px);
+  letter-spacing: 0.02em;
+  transition: box-shadow 0.2s var(--expose);
+}
+.rg-input::placeholder {
+  color: var(--d4);
+}
+.rg-input:hover {
+  box-shadow: inset 0 0 0 1px var(--d3);
+}
+.rg-input:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--em);
+}
+.rg-btn:disabled {
+  cursor: progress;
+  background: var(--d4);
+}
+
+/* ---- /check: a discipline folded open on demand ---- */
+.rg-fold {
+  border-top: 1px solid var(--d2);
+}
+.rg-fold > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 0;
+}
+.rg-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.rg-fold > summary:hover .rg-sign {
+  color: var(--em-hot) !important;
+}

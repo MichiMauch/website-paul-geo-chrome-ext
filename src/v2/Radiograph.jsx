@@ -33,7 +33,7 @@ import storeBadgeUrl from "../assets/chrome-webstore-badge.png";
    ============================================================ */
 export const HEADER_H = 52 + 24;
 
-function EdgeNav() {
+export function EdgeNav() {
   return (
     <div
       style={{
@@ -84,6 +84,13 @@ function EdgeNav() {
           </span>
         </a>
         <div style={{ display: "flex", alignItems: "center", gap: 20, flexShrink: 0 }}>
+          <a
+            href="/check"
+            className="rg-stamp"
+            style={{ color: "var(--d4)", textDecoration: "none", whiteSpace: "nowrap" }}
+          >
+            Check a URL
+          </a>
           <a
             href="/changelog"
             className="rg-stamp rg-nav-link"
@@ -1016,46 +1023,53 @@ function Close() {
         Works on any page you can open · no account · nothing to configure
       </Meta>
 
-      <footer
+      <SiteFooter />
+    </Plate>
+  );
+}
+
+/* The footer row, shared with /check. */
+export function SiteFooter() {
+  return (
+    <footer
+      style={{
+        marginTop: "clamp(80px, 14vh, 170px)",
+        borderTop: "1px solid var(--d1)",
+        padding: "24px 0 30px",
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
+        gap: 18,
+        flexWrap: "wrap",
+      }}
+    >
+      <Meta>Paul AI GEO Analyzer · NETNODE</Meta>
+      <div
         style={{
-          marginTop: "clamp(80px, 14vh, 170px)",
-          borderTop: "1px solid var(--d1)",
-          padding: "24px 0 30px",
           display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          gap: 18,
+          gap: "clamp(14px, 2vw, 30px)",
           flexWrap: "wrap",
         }}
       >
-        <Meta>Paul AI GEO Analyzer · NETNODE</Meta>
-        <div
-          style={{
-            display: "flex",
-            gap: "clamp(14px, 2vw, 30px)",
-            flexWrap: "wrap",
-          }}
-        >
-          {[
-            ["Changelog", "/changelog"],
-            ["Tech-Changelog", "/tech-changelog"],
-            ["Privacy", "/privacy"],
-            ["Legal Notice", "/legal-notice"],
-            ["Chrome Web Store", STORE_URL],
-            ["GitHub", REPO_URL],
-          ].map(([t, href]) => (
-            <a
-              key={t}
-              href={href}
-              className="rg-stamp rg-link"
-              style={{ color: "var(--d4)", borderBottomColor: "transparent" }}
-            >
-              {t}
-            </a>
-          ))}
-        </div>
-      </footer>
-    </Plate>
+        {[
+          ["Changelog", "/changelog"],
+          ["Tech-Changelog", "/tech-changelog"],
+          ["Privacy", "/privacy"],
+          ["Legal Notice", "/legal-notice"],
+          ["Chrome Web Store", STORE_URL],
+          ["GitHub", REPO_URL],
+        ].map(([t, href]) => (
+          <a
+            key={t}
+            href={href}
+            className="rg-stamp rg-link"
+            style={{ color: "var(--d4)", borderBottomColor: "transparent" }}
+          >
+            {t}
+          </a>
+        ))}
+      </div>
+    </footer>
   );
 }
 
