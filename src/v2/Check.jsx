@@ -347,7 +347,7 @@ export default function CheckPage() {
             </p>
           )}
           {state.status === "idle" && (
-            <Meta>Runs on our server · public pages only · no account · results are not published</Meta>
+            <Meta>Runs on our server · public pages only · no account · not published · kept 12 months for our statistics</Meta>
           )}
         </div>
       </Plate>

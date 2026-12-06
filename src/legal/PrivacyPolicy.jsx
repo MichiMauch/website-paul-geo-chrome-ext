@@ -63,7 +63,7 @@ export function PrivacyPolicyPage() {
           <ul style={{ margin: 0, paddingLeft: "1.2em" }}>
             <li style={li}>Page analysis runs <strong>100% locally</strong> in your browser. No accounts, no cookies, no persistent host permissions.</li>
             <li style={li}>Per fresh analysis the extension sends <strong>one anonymous, non-personal usage record</strong> (opt-out): scores and which recommendations triggered — <strong>never URLs, hostnames, titles or page content</strong>.</li>
-            <li style={li}>The <strong>online check</strong> on <Code>/check</Code> is different: it runs on our server. The address you enter is fetched from there; nothing is stored beyond a short cache and the report link (24 hours).</li>
+            <li style={li}>The <strong>online check</strong> on <Code>/check</Code> is different: it runs on our server. The address you enter is fetched from there. The address and its result are stored for <strong>12 months</strong> for our own statistics, without your IP address.</li>
             <li style={li}>The website uses <strong>cookieless, self-hosted analytics</strong>. There are no cookies anywhere, so there is no cookie banner.</li>
             <li style={li}>You can turn statistics off at any time, and remove all local data by uninstalling the extension.</li>
           </ul>
@@ -167,7 +167,8 @@ export function PrivacyPolicyPage() {
           crawlers. The service identifies itself as <Code>PaulGEO/1.0</Code> and follows the robots.txt of the checked site; details on the <a href="/bot" style={link}>crawler page</a>.
         </p>
         <ul style={{ margin: "0 0 14px", paddingLeft: "1.2em" }}>
-          <li style={li}>The result is kept <strong>in memory for one hour</strong>, so repeated checks of the same address do not hit that site again. The full HTML report is kept in memory for <strong>24 hours</strong> under an unguessable link, then discarded. Nothing is written to a database, and a restart erases all of it.</li>
+          <li style={li}>The result is kept <strong>in memory for one hour</strong>, so repeated checks of the same address do not hit that site again. The full HTML report is kept in memory for <strong>24 hours</strong> under an unguessable link, then discarded.</li>
+          <li style={li}>Each check is stored in our database for <strong>12 months</strong> and then deleted automatically: the address entered, the address after redirects, the time, the score, the category scores, the keys of the findings, or the error code if the check failed. Neither the page content nor the report nor anything about you is stored. We use these records only for our own statistics on an internal, password-protected dashboard; they are not published or passed on.</li>
           <li style={li}>Your IP address is used <strong>in memory only</strong> to limit the number of checks per visitor and is never stored or logged.</li>
           <li style={li}>Results are not published and not listed anywhere. Anyone you give the report link to can open it until it expires.</li>
           <li style={li}>The checked address appears in the page URL (<Code>/check?url=…</Code>), so the cookieless web analytics in section 8 records it as a page view.</li>
@@ -218,7 +219,7 @@ export function PrivacyPolicyPage() {
         <ul style={{ margin: "0 0 14px", paddingLeft: "1.2em" }}>
           <li style={li}>Die Seiten-Analyse läuft <strong>zu 100% lokal</strong> im Browser. Keine Konten, keine Cookies, keine persistenten Host-Berechtigungen.</li>
           <li style={li}>Pro frischer Analyse sendet die Extension <strong>einen anonymen, nicht personenbezogenen Datensatz</strong> (Opt-out): Scores und ausgelöste Empfehlungen — <strong>nie URLs, Hostnamen, Titel oder Seiteninhalte</strong>.</li>
-          <li style={li}>Der <strong>Online-Check</strong> unter <Code>/check</Code> läuft dagegen auf unserem Server. Die eingegebene Adresse wird von dort abgerufen; gespeichert wird nur ein kurzer Zwischenspeicher und der Report-Link (24 Stunden).</li>
+          <li style={li}>Der <strong>Online-Check</strong> unter <Code>/check</Code> läuft dagegen auf unserem Server. Die eingegebene Adresse wird von dort abgerufen; Adresse und Ergebnis speichern wir <strong>12 Monate</strong> für unsere eigene Statistik, ohne Ihre IP-Adresse.</li>
           <li style={li}>Die Website nutzt <strong>cookieless, selbst gehostete Web-Analyse</strong>. Es gibt keine Cookies — daher kein Cookie-Banner.</li>
           <li style={li}>Die Statistik lässt sich jederzeit abschalten; alle lokalen Daten werden durch Deinstallation entfernt.</li>
         </ul>
@@ -284,7 +285,11 @@ export function PrivacyPolicyPage() {
           Server (gehostet bei Hetzner). Die eingegebene Adresse geht an den Prüfdienst, der die öffentliche Seite samt
           {" "}<Code>robots.txt</Code>, <Code>llms.txt</Code> und Sitemap abruft und sie mit den User-Agents gängiger KI-Crawler
           anfragt (Kennung <Code>PaulGEO/1.0</Code>, beachtet die robots.txt der geprüften Seite). Das Ergebnis bleibt eine Stunde im Arbeitsspeicher, der vollständige
-          Report 24 Stunden unter einem nicht erratbaren Link; es gibt keine Datenbank, ein Neustart löscht alles. Die
+          Report 24 Stunden unter einem nicht erratbaren Link. Jede Prüfung wird <strong>12 Monate</strong> in unserer Datenbank
+          gespeichert und danach automatisch gelöscht: eingegebene Adresse, Adresse nach Weiterleitungen, Zeitpunkt, Punktzahl,
+          Kategorie-Werte, die Kennungen der Befunde bzw. bei einem Fehler der Fehlercode. Weder Seiteninhalt noch Report
+          noch Angaben zu Ihrer Person werden gespeichert; wir nutzen die Daten nur für unsere eigene Statistik in einem
+          internen, passwortgeschützten Dashboard und geben sie nicht weiter. Die
           IP-Adresse dient nur im Arbeitsspeicher der Begrenzung der Prüfungen pro Besucher und wird weder gespeichert noch
           protokolliert. Ergebnisse werden nicht veröffentlicht. Weil die geprüfte Adresse in der Seitenadresse steht
           ({" "}<Code>/check?url=…</Code>), erfasst die Web-Analyse aus Punkt 8 sie als Seitenaufruf.
