@@ -328,7 +328,7 @@ export default function CheckPage() {
         </div>
         <div aria-live="polite" style={{ marginTop: 18, minHeight: 24 }}>
           {state.status === "loading" && (
-            <Meta>Reading {hostOf(state.address.includes("://") ? state.address : `https://${state.address}`)} · usually 5 to 20 seconds</Meta>
+            <Meta>Reading {hostOf(state.address.includes("://") ? state.address : `https://${state.address}`)} · usually a few seconds, slow sites up to half a minute</Meta>
           )}
           {state.status === "error" && (
             <p

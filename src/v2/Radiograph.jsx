@@ -131,6 +131,53 @@ export function EdgeNav() {
   );
 }
 
+/* The way into /check from the first plate. Kept visibly separate from the
+   extension pitch above it: this one runs on our server, and says so. */
+function HeroCheck() {
+  const [value, setValue] = React.useState("");
+  return (
+    <form
+      action="/check"
+      method="get"
+      onSubmit={(e) => {
+        if (!value.trim()) e.preventDefault();
+      }}
+      style={{
+        marginTop: "clamp(30px, 4.4vh, 52px)",
+        paddingTop: "clamp(20px, 2.8vh, 30px)",
+        borderTop: "1px solid var(--d1)",
+        maxWidth: 560,
+      }}
+    >
+      <label htmlFor="hero-check" className="rg-stamp" style={{ color: "var(--d4)", display: "block", marginBottom: 10 }}>
+        No extension at hand? Check a public page online
+      </label>
+      <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+        {/* type="text", not "url": "example.com" without a scheme must be enough */}
+        <input
+          id="hero-check"
+          name="url"
+          type="text"
+          inputMode="url"
+          autoComplete="url"
+          autoCapitalize="off"
+          autoCorrect="off"
+          spellCheck="false"
+          placeholder="example.com"
+          value={value}
+          onChange={(e) => setValue(e.target.value)}
+          className="rg-input"
+          style={{ flex: "1 1 220px", padding: "12px 14px", fontSize: 15 }}
+        />
+        <button type="submit" className="rg-btn rg-btn--sm rg-btn--ghost">
+          <span>Check</span>
+          <Icon name="arrow" size={14} />
+        </button>
+      </div>
+    </form>
+  );
+}
+
 /* ============================================================
    1 — The first plate
    ============================================================ */
@@ -194,6 +241,8 @@ function Hero() {
           <Meta style={{ marginTop: "clamp(20px, 2.6vh, 30px)" }}>
             The extension sends nothing, anywhere · MIT · 6 languages
           </Meta>
+
+          <HeroCheck />
         </div>
 
         <div>
@@ -1054,6 +1103,8 @@ export function SiteFooter() {
         {[
           ["Changelog", "/changelog"],
           ["Tech-Changelog", "/tech-changelog"],
+          ["Online check", "/check"],
+          ["Crawler", "/bot"],
           ["Privacy", "/privacy"],
           ["Legal Notice", "/legal-notice"],
           ["Chrome Web Store", STORE_URL],

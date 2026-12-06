@@ -158,7 +158,7 @@ export function PrivacyPolicyPage() {
           Unlike the extension, the online check runs <strong>on our server</strong> (hosted at Hetzner). When you
           enter an address, it is sent to the check service, which fetches that public page together with its
           {" "}<Code>robots.txt</Code>, <Code>llms.txt</Code> and sitemap, and probes it with the user agents of common AI
-          crawlers. The service identifies itself as <Code>PaulGEO/1.0</Code>.
+          crawlers. The service identifies itself as <Code>PaulGEO/1.0</Code> and follows the robots.txt of the checked site; details on the <a href="/bot" style={link}>crawler page</a>.
         </p>
         <ul style={{ margin: "0 0 14px", paddingLeft: "1.2em" }}>
           <li style={li}>The result is kept <strong>in memory for one hour</strong>, so repeated checks of the same address do not hit that site again. The full HTML report is kept in memory for <strong>24 hours</strong> under an unguessable link, then discarded. Nothing is written to a database, and a restart erases all of it.</li>
@@ -273,7 +273,7 @@ export function PrivacyPolicyPage() {
           <strong>10. Online-Check:</strong> Anders als die Extension läuft der Check unter <Code>/check</Code> auf unserem
           Server (gehostet bei Hetzner). Die eingegebene Adresse geht an den Prüfdienst, der die öffentliche Seite samt
           {" "}<Code>robots.txt</Code>, <Code>llms.txt</Code> und Sitemap abruft und sie mit den User-Agents gängiger KI-Crawler
-          anfragt (Kennung <Code>PaulGEO/1.0</Code>). Das Ergebnis bleibt eine Stunde im Arbeitsspeicher, der vollständige
+          anfragt (Kennung <Code>PaulGEO/1.0</Code>, beachtet die robots.txt der geprüften Seite). Das Ergebnis bleibt eine Stunde im Arbeitsspeicher, der vollständige
           Report 24 Stunden unter einem nicht erratbaren Link; es gibt keine Datenbank, ein Neustart löscht alles. Die
           IP-Adresse dient nur im Arbeitsspeicher der Begrenzung der Prüfungen pro Besucher und wird weder gespeichert noch
           protokolliert. Ergebnisse werden nicht veröffentlicht. Weil die geprüfte Adresse in der Seitenadresse steht
