@@ -79,6 +79,12 @@ export function PrivacyPolicyPage() {
           {" "}<Code>activeTab</Code> model: it can access a page only after you click the extension icon,
           and only for the currently active tab.
         </p>
+        <p style={p}>
+          The one exception is the <strong>“Check online and share”</strong> link in the panel. Only when you
+          click it, it opens <Code>geo.mauch.rocks/check</Code> in a new tab with the address of the analyzed page
+          (without query parameters and fragment), and that check runs on our server as described in section 10.
+          The link is not offered for local or private addresses.
+        </p>
 
         <h3 style={h3}>2. Requests to the page being analyzed</h3>
         <p style={p}>
@@ -222,6 +228,10 @@ export function PrivacyPolicyPage() {
           <strong>1. Lokale Analyse &amp; Berechtigungen:</strong> Die Analyse läuft vollständig lokal im
           Browser. Keine Konten, keine Cookies, keine persistenten Host-Berechtigungen — Chrome
           {" "}<Code>activeTab</Code>-Modell (Zugriff nur auf den aktiven Tab nach Klick auf das Icon).
+          Einzige Ausnahme ist der Link „Online prüfen und teilen“ im Panel: Erst wenn Sie ihn anklicken,
+          öffnet er <Code>geo.mauch.rocks/check</Code> mit der Adresse der analysierten Seite (ohne Parameter und
+          Fragment); diese Prüfung läuft auf unserem Server (Punkt 10). Für lokale oder private Adressen wird der
+          Link nicht angeboten.
         </p>
         <p style={p}>
           <strong>2. Requests an die analysierte Website:</strong> Pro Analyse bis zu zwei Requests an die
